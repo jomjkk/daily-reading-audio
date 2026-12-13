@@ -1,0 +1,1502 @@
+{
+ "D01-1_1.0": {
+  "day": 1,
+  "story": "D01-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Mount Everest is still growing, about 4 millimeters every year. That may not seem like much, but it never stops. That's because India keeps moving into Asia, and as it moves, it pushes the mountains up a little more. So the highest mountain on Earth is still getting higher.",
+  "bytes": 108864,
+  "dur_ms": 18144,
+  "matched": 1.0
+ },
+ "D01-1_0.8": {
+  "day": 1,
+  "story": "D01-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Mount Everest is still growing, about 4 millimeters every year. That may not seem like much, but it never stops. That's because India keeps moving into Asia, and as it moves, it pushes the mountains up a little more. So the highest mountain on Earth is still getting higher.",
+  "bytes": 135936,
+  "dur_ms": 22656,
+  "matched": 1.0
+ },
+ "D01-2_1.0": {
+  "day": 1,
+  "story": "D01-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Istanbul is the only big city that sits in two parts of the world at the same time. One side is in Europe, the other side is in Asia, and the water between them is the Bosphorus. Bridges over the water and tunnels under it join the two sides.",
+  "bytes": 92592,
+  "dur_ms": 15432,
+  "matched": 1.0
+ },
+ "D01-2_0.8": {
+  "day": 1,
+  "story": "D01-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Istanbul is the only big city that sits in two parts of the world at the same time. One side is in Europe, the other side is in Asia, and the water between them is the Bosphorus. Bridges over the water and tunnels under it join the two sides.",
+  "bytes": 115632,
+  "dur_ms": 19272,
+  "matched": 1.0
+ },
+ "D02-1_1.0": {
+  "day": 2,
+  "story": "D02-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Thai people call their city Krung Thep, and the world calls it Bangkok, but both are only a small part of its full name. Here it is. In English letters, that is 168 letters long, a world record for the longest place name.",
+  "bytes": 93168,
+  "dur_ms": 15528,
+  "matched": 1.0
+ },
+ "D02-1_0.8": {
+  "day": 2,
+  "story": "D02-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Thai people call their city Krung Thep, and the world calls it Bangkok, but both are only a small part of its full name. Here it is. In English letters, that is 168 letters long, a world record for the longest place name.",
+  "bytes": 116352,
+  "dur_ms": 19392,
+  "matched": 1.0
+ },
+ "D02-2_1.0": {
+  "day": 2,
+  "story": "D02-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In Japan, there is a train station under a mountain. Its name is Doai, and the trains stop 70 meters down, in a long tunnel. No one works there, and there is not much light. To get out, you have to go up 462 steps. People in Japan call it the \"Number 1 Mole Station.\"",
+  "bytes": 120960,
+  "dur_ms": 20160,
+  "matched": 1.0
+ },
+ "D02-2_0.8": {
+  "day": 2,
+  "story": "D02-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In Japan, there is a train station under a mountain. Its name is Doai, and the trains stop 70 meters down, in a long tunnel. No one works there, and there is not much light. To get out, you have to go up 462 steps. People in Japan call it the \"Number 1 Mole Station.\"",
+  "bytes": 151056,
+  "dur_ms": 25176,
+  "matched": 1.0
+ },
+ "D03-1_1.0": {
+  "day": 3,
+  "story": "D03-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In Meghalaya, in India, people do not make some of their bridges, they grow them. They take the roots of a tree and move them over a river. Over many years, the roots grow into a bridge. Most bridges get older and worse, but these ones keep growing. Some of them can hold 50 people at the same time.",
+  "bytes": 121680,
+  "dur_ms": 20280,
+  "matched": 1.0
+ },
+ "D03-1_0.8": {
+  "day": 3,
+  "story": "D03-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In Meghalaya, in India, people do not make some of their bridges, they grow them. They take the roots of a tree and move them over a river. Over many years, the roots grow into a bridge. Most bridges get older and worse, but these ones keep growing. Some of them can hold 50 people at the same time.",
+  "bytes": 152064,
+  "dur_ms": 25344,
+  "matched": 1.0
+ },
+ "D03-2_1.0": {
+  "day": 3,
+  "story": "D03-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "If you put something in a new baby's hand, the baby holds on to it. This hold is so strong that a baby can hold its own body up for a few seconds. Babies do not learn this. It is there from the first day.",
+  "bytes": 83952,
+  "dur_ms": 13992,
+  "matched": 1.0
+ },
+ "D03-2_0.8": {
+  "day": 3,
+  "story": "D03-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "If you put something in a new baby's hand, the baby holds on to it. This hold is so strong that a baby can hold its own body up for a few seconds. Babies do not learn this. It is there from the first day.",
+  "bytes": 104976,
+  "dur_ms": 17496,
+  "matched": 1.0
+ },
+ "D04-1_1.0": {
+  "day": 4,
+  "story": "D04-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "There is a small squid in Hawaii that lives with bacteria that make light. At night, there is still some light in the water, so a squid would make a shadow. From under it, that shadow would show where it is. So the squid uses its bacteria to give off light from its body, the same as the light around it. With that light, there is no shadow, and no one under it can see the squid.",
+  "bytes": 141696,
+  "dur_ms": 23616,
+  "matched": 1.0
+ },
+ "D04-1_0.8": {
+  "day": 4,
+  "story": "D04-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "There is a small squid in Hawaii that lives with bacteria that make light. At night, there is still some light in the water, so a squid would make a shadow. From under it, that shadow would show where it is. So the squid uses its bacteria to give off light from its body, the same as the light around it. With that light, there is no shadow, and no one under it can see the squid.",
+  "bytes": 176976,
+  "dur_ms": 29496,
+  "matched": 1.0
+ },
+ "D04-2_1.0": {
+  "day": 4,
+  "story": "D04-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In Death Valley, big rocks move over the desert, and you can see the long lines they leave. For years, no one knew how, until 2014, when a team watched it with cameras. At night, a little water there turns into ice. Then, in the day, the wind pushes the ice into the rocks, and they move a little at a time.",
+  "bytes": 129024,
+  "dur_ms": 21504,
+  "matched": 0.968
+ },
+ "D04-2_0.8": {
+  "day": 4,
+  "story": "D04-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In Death Valley, big rocks move over the desert, and you can see the long lines they leave. For years, no one knew how, until 2014, when a team watched it with cameras. At night, a little water there turns into ice. Then, in the day, the wind pushes the ice into the rocks, and they move a little at a time.",
+  "bytes": 161136,
+  "dur_ms": 26856,
+  "matched": 0.968
+ },
+ "D05-1_1.0": {
+  "day": 5,
+  "story": "D05-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Your liver can grow back. Doctors can take out up to 75 percent of it. In just a few weeks, the other 25 percent grows until the liver is about as big as before. No other part of your body can do this so well.",
+  "bytes": 91296,
+  "dur_ms": 15216,
+  "matched": 0.911
+ },
+ "D05-1_0.8": {
+  "day": 5,
+  "story": "D05-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Your liver can grow back. Doctors can take out up to 75 percent of it. In just a few weeks, the other 25 percent grows until the liver is about as big as before. No other part of your body can do this so well.",
+  "bytes": 114048,
+  "dur_ms": 19008,
+  "matched": 0.911
+ },
+ "D05-2_1.0": {
+  "day": 5,
+  "story": "D05-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In Ladakh, in India, there is a hill where cars seem to go up on their own. Drivers stop on the road and let the car go, and it starts moving up the hill. But it is not really going up. The mountains all around make the road look like it goes up, when it really goes down. People call it Magnetic Hill, but the trick is all in your eyes.",
+  "bytes": 130608,
+  "dur_ms": 21768,
+  "matched": 1.0
+ },
+ "D05-2_0.8": {
+  "day": 5,
+  "story": "D05-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In Ladakh, in India, there is a hill where cars seem to go up on their own. Drivers stop on the road and let the car go, and it starts moving up the hill. But it is not really going up. The mountains all around make the road look like it goes up, when it really goes down. People call it Magnetic Hill, but the trick is all in your eyes.",
+  "bytes": 163152,
+  "dur_ms": 27192,
+  "matched": 1.0
+ },
+ "D06-1_1.0": {
+  "day": 6,
+  "story": "D06-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Most bacteria are so small that you cannot see them with your eyes. But in the Caribbean, people found one that is up to 1 centimeter long. That is 5,000 times bigger than most bacteria, so you can hold it in your hand. And this big thing is just one cell.",
+  "bytes": 104400,
+  "dur_ms": 17400,
+  "matched": 1.0
+ },
+ "D06-1_0.8": {
+  "day": 6,
+  "story": "D06-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Most bacteria are so small that you cannot see them with your eyes. But in the Caribbean, people found one that is up to 1 centimeter long. That is 5,000 times bigger than most bacteria, so you can hold it in your hand. And this big thing is just one cell.",
+  "bytes": 130464,
+  "dur_ms": 21744,
+  "matched": 1.0
+ },
+ "D06-2_1.0": {
+  "day": 6,
+  "story": "D06-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Over one river in Venezuela, there is lightning up to 160 nights a year. The storm can go on for up to 10 hours a night, with lightning about 280 times every hour. It happens where the Catatumbo River meets Lake Maracaibo, and the mountains and wind around it keep making new storms. People call it the Catatumbo Lightning.",
+  "bytes": 132336,
+  "dur_ms": 22056,
+  "matched": 0.966
+ },
+ "D06-2_0.8": {
+  "day": 6,
+  "story": "D06-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Over one river in Venezuela, there is lightning up to 160 nights a year. The storm can go on for up to 10 hours a night, with lightning about 280 times every hour. It happens where the Catatumbo River meets Lake Maracaibo, and the mountains and wind around it keep making new storms. People call it the Catatumbo Lightning.",
+  "bytes": 165312,
+  "dur_ms": 27552,
+  "matched": 0.966
+ },
+ "D07-1_1.0": {
+  "day": 7,
+  "story": "D07-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In Samut Songkhram, there is a market right on a train line. People sell food on both sides of the line, and some even put it right on the line. 8 times a day, a train comes. When people hear it, they move everything back in a few seconds, and the train goes by just a few centimeters from the food. When it is gone, they put everything out again, and the market goes on.",
+  "bytes": 145296,
+  "dur_ms": 24216,
+  "matched": 1.0
+ },
+ "D07-1_0.8": {
+  "day": 7,
+  "story": "D07-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In Samut Songkhram, there is a market right on a train line. People sell food on both sides of the line, and some even put it right on the line. 8 times a day, a train comes. When people hear it, they move everything back in a few seconds, and the train goes by just a few centimeters from the food. When it is gone, they put everything out again, and the market goes on.",
+  "bytes": 181440,
+  "dur_ms": 30240,
+  "matched": 1.0
+ },
+ "D07-2_1.0": {
+  "day": 7,
+  "story": "D07-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "The Lyrebird in Australia can copy the sounds around it, and it is very good at it. It copies many other birds, but it does not stop there. It can also sound like a baby, a camera, or even a car. Few birds have a voice that can do so much.",
+  "bytes": 100224,
+  "dur_ms": 16704,
+  "matched": 1.0
+ },
+ "D07-2_0.8": {
+  "day": 7,
+  "story": "D07-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "The Lyrebird in Australia can copy the sounds around it, and it is very good at it. It copies many other birds, but it does not stop there. It can also sound like a baby, a camera, or even a car. Few birds have a voice that can do so much.",
+  "bytes": 125136,
+  "dur_ms": 20856,
+  "matched": 1.0
+ },
+ "D08-1_1.0": {
+  "day": 8,
+  "story": "D08-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Every winter in Harbin, China, people make a city out of ice. They take the ice from the Songhua River, which is all ice at that time of year. With it, they make buildings that are as big as real ones. At night, lights in the ice turn the city into many colors.",
+  "bytes": 104976,
+  "dur_ms": 17496,
+  "matched": 1.0
+ },
+ "D08-1_0.8": {
+  "day": 8,
+  "story": "D08-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Every winter in Harbin, China, people make a city out of ice. They take the ice from the Songhua River, which is all ice at that time of year. With it, they make buildings that are as big as real ones. At night, lights in the ice turn the city into many colors.",
+  "bytes": 131040,
+  "dur_ms": 21840,
+  "matched": 1.0
+ },
+ "D08-2_1.0": {
+  "day": 8,
+  "story": "D08-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In Central America, one kind of tree gives ants a house and food. The ants live in big spikes on the tree, and the tree makes food just for them. And the ants pay it back: they go after anything that tries to eat the tree, even things much bigger than them.",
+  "bytes": 96912,
+  "dur_ms": 16152,
+  "matched": 1.0
+ },
+ "D08-2_0.8": {
+  "day": 8,
+  "story": "D08-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In Central America, one kind of tree gives ants a house and food. The ants live in big spikes on the tree, and the tree makes food just for them. And the ants pay it back: they go after anything that tries to eat the tree, even things much bigger than them.",
+  "bytes": 120960,
+  "dur_ms": 20160,
+  "matched": 1.0
+ },
+ "D09-1_1.0": {
+  "day": 9,
+  "story": "D09-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "The Amazon runs for about 6,400 kilometers through South America, and yet there is not one bridge over it. That's because most of it goes through deep forest, where there are very few roads. So if people want to get to the other side, they take a boat.",
+  "bytes": 98352,
+  "dur_ms": 16392,
+  "matched": 1.0
+ },
+ "D09-1_0.8": {
+  "day": 9,
+  "story": "D09-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "The Amazon runs for about 6,400 kilometers through South America, and yet there is not one bridge over it. That's because most of it goes through deep forest, where there are very few roads. So if people want to get to the other side, they take a boat.",
+  "bytes": 122832,
+  "dur_ms": 20472,
+  "matched": 1.0
+ },
+ "D09-2_1.0": {
+  "day": 9,
+  "story": "D09-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In the Namib Desert, there is a plant that only ever grows two leaves. It can live for up to 2,000 years, and each leaf keeps growing all that time. Over time, the wind splits them into many long parts, but the plant never lets them go.",
+  "bytes": 95472,
+  "dur_ms": 15912,
+  "matched": 0.957
+ },
+ "D09-2_0.8": {
+  "day": 9,
+  "story": "D09-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In the Namib Desert, there is a plant that only ever grows two leaves. It can live for up to 2,000 years, and each leaf keeps growing all that time. Over time, the wind splits them into many long parts, but the plant never lets them go.",
+  "bytes": 119232,
+  "dur_ms": 19872,
+  "matched": 0.957
+ },
+ "D10-1_1.0": {
+  "day": 10,
+  "story": "D10-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In Alaska, the Wood frog gets through the winter by turning into ice. Most of the water in its body becomes ice, its heart stops, and its blood does not move. For a while, nothing in its body works. Then, when winter ends, the ice turns back into water, its heart starts again, and the frog goes on with its life.",
+  "bytes": 127728,
+  "dur_ms": 21288,
+  "matched": 1.0
+ },
+ "D10-1_0.8": {
+  "day": 10,
+  "story": "D10-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In Alaska, the Wood frog gets through the winter by turning into ice. Most of the water in its body becomes ice, its heart stops, and its blood does not move. For a while, nothing in its body works. Then, when winter ends, the ice turns back into water, its heart starts again, and the frog goes on with its life.",
+  "bytes": 159696,
+  "dur_ms": 26616,
+  "matched": 1.0
+ },
+ "D10-2_1.0": {
+  "day": 10,
+  "story": "D10-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "On the island of New Guinea, people speak more than 850 different languages. That is about 12 percent of all the languages that people still speak on Earth. Many of them come from small groups who live in the mountains, far from each other. Two countries share the island: Papua New Guinea and Indonesia.",
+  "bytes": 115488,
+  "dur_ms": 19248,
+  "matched": 0.963
+ },
+ "D10-2_0.8": {
+  "day": 10,
+  "story": "D10-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "On the island of New Guinea, people speak more than 850 different languages. That is about 12 percent of all the languages that people still speak on Earth. Many of them come from small groups who live in the mountains, far from each other. Two countries share the island: Papua New Guinea and Indonesia.",
+  "bytes": 144288,
+  "dur_ms": 24048,
+  "matched": 0.963
+ },
+ "D11-1_1.0": {
+  "day": 11,
+  "story": "D11-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In Utah, there is a forest of about 40,000 trees, but all of them are really one living thing. Its name is Pando, and every tree in it is a copy of the same tree. Under the ground, one big root system joins them all. Pando weighs about 6,000 tons, so it may be one of the biggest living things on Earth.",
+  "bytes": 124128,
+  "dur_ms": 20688,
+  "matched": 1.0
+ },
+ "D11-1_0.8": {
+  "day": 11,
+  "story": "D11-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In Utah, there is a forest of about 40,000 trees, but all of them are really one living thing. Its name is Pando, and every tree in it is a copy of the same tree. Under the ground, one big root system joins them all. Pando weighs about 6,000 tons, so it may be one of the biggest living things on Earth.",
+  "bytes": 155232,
+  "dur_ms": 25872,
+  "matched": 1.0
+ },
+ "D11-2_1.0": {
+  "day": 11,
+  "story": "D11-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Your brain is only about 2 percent of your body, but it uses about 20 percent of its energy. It also takes about 20 percent of the oxygen in your blood. Most of that energy goes into helping its cells send messages to each other.",
+  "bytes": 88128,
+  "dur_ms": 14688,
+  "matched": 0.867
+ },
+ "D11-2_0.8": {
+  "day": 11,
+  "story": "D11-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Your brain is only about 2 percent of your body, but it uses about 20 percent of its energy. It also takes about 20 percent of the oxygen in your blood. Most of that energy goes into helping its cells send messages to each other.",
+  "bytes": 110160,
+  "dur_ms": 18360,
+  "matched": 0.867
+ },
+ "D12-1_1.0": {
+  "day": 12,
+  "story": "D12-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Most plants move too slowly for you to see, but the Dancing Plant is different. Next to each big leaf, there are two small ones that go around and around all day. They move so fast that you can see it with your own eyes. They follow the light, and some people say they also move to sound, but that may not be right.",
+  "bytes": 119664,
+  "dur_ms": 19944,
+  "matched": 1.0
+ },
+ "D12-1_0.8": {
+  "day": 12,
+  "story": "D12-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Most plants move too slowly for you to see, but the Dancing Plant is different. Next to each big leaf, there are two small ones that go around and around all day. They move so fast that you can see it with your own eyes. They follow the light, and some people say they also move to sound, but that may not be right.",
+  "bytes": 149472,
+  "dur_ms": 24912,
+  "matched": 1.0
+ },
+ "D12-2_1.0": {
+  "day": 12,
+  "story": "D12-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "If you eat ice cream too fast, you may get a pain in your head for a few seconds. It starts when something cold touches the top of your mouth. The cold changes how the blood moves there very fast, and this sends pain messages to your brain. But your brain thinks the pain comes from your head, so that is where you feel it.",
+  "bytes": 116208,
+  "dur_ms": 19368,
+  "matched": 1.0
+ },
+ "D12-2_0.8": {
+  "day": 12,
+  "story": "D12-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "If you eat ice cream too fast, you may get a pain in your head for a few seconds. It starts when something cold touches the top of your mouth. The cold changes how the blood moves there very fast, and this sends pain messages to your brain. But your brain thinks the pain comes from your head, so that is where you feel it.",
+  "bytes": 145152,
+  "dur_ms": 24192,
+  "matched": 1.0
+ },
+ "D13-1_1.0": {
+  "day": 13,
+  "story": "D13-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "The Hooded Pitohui of New Guinea is one of the very few birds in the world with poison in its body. Its skin has the same kind of poison as the poison frogs of South America. The bird does not make this poison, but gets it from its food. So if you touch one, your hand may not feel right for a while.",
+  "bytes": 112608,
+  "dur_ms": 18768,
+  "matched": 1.0
+ },
+ "D13-1_0.8": {
+  "day": 13,
+  "story": "D13-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "The Hooded Pitohui of New Guinea is one of the very few birds in the world with poison in its body. Its skin has the same kind of poison as the poison frogs of South America. The bird does not make this poison, but gets it from its food. So if you touch one, your hand may not feel right for a while.",
+  "bytes": 140688,
+  "dur_ms": 23448,
+  "matched": 1.0
+ },
+ "D13-2_1.0": {
+  "day": 13,
+  "story": "D13-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "High up in the Taipei 101 building, there is a ball that weighs 660 tons. It is there to help keep the building still. When strong wind or an earthquake moves the building one way, the ball moves the other way. This can make the building move up to 40 percent less. And people can go up and see the ball with their own eyes.",
+  "bytes": 127584,
+  "dur_ms": 21264,
+  "matched": 0.969
+ },
+ "D13-2_0.8": {
+  "day": 13,
+  "story": "D13-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "High up in the Taipei 101 building, there is a ball that weighs 660 tons. It is there to help keep the building still. When strong wind or an earthquake moves the building one way, the ball moves the other way. This can make the building move up to 40 percent less. And people can go up and see the ball with their own eyes.",
+  "bytes": 159408,
+  "dur_ms": 26568,
+  "matched": 0.969
+ },
+ "D14-1_1.0": {
+  "day": 14,
+  "story": "D14-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "On La Gomera, a small island in Spain, people can talk to each other just by whistling. People call this language Silbo Gomero, and it turns each Spanish word into a whistle. A whistle can carry for about 3 kilometers over the deep valleys, much farther than a voice can. Today, children on the island learn it at school.",
+  "bytes": 124992,
+  "dur_ms": 20832,
+  "matched": 1.0
+ },
+ "D14-1_0.8": {
+  "day": 14,
+  "story": "D14-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "On La Gomera, a small island in Spain, people can talk to each other just by whistling. People call this language Silbo Gomero, and it turns each Spanish word into a whistle. A whistle can carry for about 3 kilometers over the deep valleys, much farther than a voice can. Today, children on the island learn it at school.",
+  "bytes": 156240,
+  "dur_ms": 26040,
+  "matched": 1.0
+ },
+ "D14-2_1.0": {
+  "day": 14,
+  "story": "D14-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "About 360 kilometers from Tokyo, there is a small island, Aogashima, and all of it is a volcano. Inside it, there is a second, smaller volcano. If you look at it from high up, you see a volcano inside a volcano. And about 170 people live on the island.",
+  "bytes": 116352,
+  "dur_ms": 19392,
+  "matched": 1.0
+ },
+ "D14-2_0.8": {
+  "day": 14,
+  "story": "D14-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "About 360 kilometers from Tokyo, there is a small island, Aogashima, and all of it is a volcano. Inside it, there is a second, smaller volcano. If you look at it from high up, you see a volcano inside a volcano. And about 170 people live on the island.",
+  "bytes": 145296,
+  "dur_ms": 24216,
+  "matched": 1.0
+ },
+ "D15-1_1.0": {
+  "day": 15,
+  "story": "D15-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Mint makes your mouth feel cold, but it does not really make it any colder. In your mouth, there are small parts that tell your brain when something is cold. Mint has something in it called Menthol, and Menthol turns these parts on, the same way ice does. So your brain thinks your mouth is cold, but it is just a trick.",
+  "bytes": 118512,
+  "dur_ms": 19752,
+  "matched": 1.0
+ },
+ "D15-1_0.8": {
+  "day": 15,
+  "story": "D15-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Mint makes your mouth feel cold, but it does not really make it any colder. In your mouth, there are small parts that tell your brain when something is cold. Mint has something in it called Menthol, and Menthol turns these parts on, the same way ice does. So your brain thinks your mouth is cold, but it is just a trick.",
+  "bytes": 148176,
+  "dur_ms": 24696,
+  "matched": 1.0
+ },
+ "D15-2_1.0": {
+  "day": 15,
+  "story": "D15-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "One of Jupiter's moons, Europa, has a big ocean under its ice. The ice on top may be many kilometers deep, but the water under it is not ice. Jupiter pulls on Europa all the time, and this keeps the water warm. This ocean may have about two times as much water as all the oceans on Earth.",
+  "bytes": 116928,
+  "dur_ms": 19488,
+  "matched": 1.0
+ },
+ "D15-2_0.8": {
+  "day": 15,
+  "story": "D15-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "One of Jupiter's moons, Europa, has a big ocean under its ice. The ice on top may be many kilometers deep, but the water under it is not ice. Jupiter pulls on Europa all the time, and this keeps the water warm. This ocean may have about two times as much water as all the oceans on Earth.",
+  "bytes": 146016,
+  "dur_ms": 24336,
+  "matched": 1.0
+ },
+ "D16-1_1.0": {
+  "day": 16,
+  "story": "D16-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "When you put your face in cold water, your body changes in just a few seconds. Your heart slows down, in some people by up to 50 percent. Your body also sends less blood to your arms and legs, and more to your heart and brain. This helps you use less oxygen, so you can be under water for longer.",
+  "bytes": 118224,
+  "dur_ms": 19704,
+  "matched": 0.967
+ },
+ "D16-1_0.8": {
+  "day": 16,
+  "story": "D16-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "When you put your face in cold water, your body changes in just a few seconds. Your heart slows down, in some people by up to 50 percent. Your body also sends less blood to your arms and legs, and more to your heart and brain. This helps you use less oxygen, so you can be under water for longer.",
+  "bytes": 147744,
+  "dur_ms": 24624,
+  "matched": 0.967
+ },
+ "D16-2_1.0": {
+  "day": 16,
+  "story": "D16-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In China, there is a temple that hangs on the side of a mountain, about 75 meters up from the ground. People built it more than 1,500 years ago. It sits on wood that goes deep into the rock. Inside, it has places for Buddhist, Taoist and Confucian people, all in one building.",
+  "bytes": 117648,
+  "dur_ms": 19608,
+  "matched": 0.962
+ },
+ "D16-2_0.8": {
+  "day": 16,
+  "story": "D16-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In China, there is a temple that hangs on the side of a mountain, about 75 meters up from the ground. People built it more than 1,500 years ago. It sits on wood that goes deep into the rock. Inside, it has places for Buddhist, Taoist and Confucian people, all in one building.",
+  "bytes": 147024,
+  "dur_ms": 24504,
+  "matched": 0.962
+ },
+ "D16-3_1.0": {
+  "day": 16,
+  "story": "D16-3",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Your body is not the same body you had 10 years ago. Little by little, it takes away old parts and makes new ones. Take your bones. They are living things. Every day, some cells eat away old bone, and other cells build new bone in its place. At any time, about 5 percent of your bone is changing like this, so every 10 years or so, you get a new skeleton. Your skin is even faster. Every minute, you lose about 30,000 to 40,000 dead skin cells. But the fastest of all are the cells in your taste buds, on your tongue. Food and acid wear them out, so your body makes new ones every 10 to 14 days.",
+  "bytes": 259920,
+  "dur_ms": 43320,
+  "matched": 0.917
+ },
+ "D16-3_0.8": {
+  "day": 16,
+  "story": "D16-3",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Your body is not the same body you had 10 years ago. Little by little, it takes away old parts and makes new ones. Take your bones. They are living things. Every day, some cells eat away old bone, and other cells build new bone in its place. At any time, about 5 percent of your bone is changing like this, so every 10 years or so, you get a new skeleton. Your skin is even faster. Every minute, you lose about 30,000 to 40,000 dead skin cells. But the fastest of all are the cells in your taste buds, on your tongue. Food and acid wear them out, so your body makes new ones every 10 to 14 days.",
+  "bytes": 324720,
+  "dur_ms": 54120,
+  "matched": 0.917
+ },
+ "D17-1_1.0": {
+  "day": 17,
+  "story": "D17-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "An octopus has three hearts. Two of them send blood to its gills, and the last one sends it to all the other parts of its body. Its blood is blue, because of something in it that helps it carry oxygen in cold water. And about two out of three of its brain cells are not in its head, but in its arms.",
+  "bytes": 115488,
+  "dur_ms": 19248,
+  "matched": 1.0
+ },
+ "D17-1_0.8": {
+  "day": 17,
+  "story": "D17-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "An octopus has three hearts. Two of them send blood to its gills, and the last one sends it to all the other parts of its body. Its blood is blue, because of something in it that helps it carry oxygen in cold water. And about two out of three of its brain cells are not in its head, but in its arms.",
+  "bytes": 144288,
+  "dur_ms": 24048,
+  "matched": 1.0
+ },
+ "D17-2_1.0": {
+  "day": 17,
+  "story": "D17-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "At night, the Kawah Ijen volcano in Indonesia burns with blue fire. Gas comes out of the ground there at up to 600 degrees. When the gas meets the oxygen in the air, it starts to burn, and the fire can be 5 meters high. Some of it even runs down the mountain like a blue river.",
+  "bytes": 114480,
+  "dur_ms": 19080,
+  "matched": 0.965
+ },
+ "D17-2_0.8": {
+  "day": 17,
+  "story": "D17-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "At night, the Kawah Ijen volcano in Indonesia burns with blue fire. Gas comes out of the ground there at up to 600 degrees. When the gas meets the oxygen in the air, it starts to burn, and the fire can be 5 meters high. Some of it even runs down the mountain like a blue river.",
+  "bytes": 142992,
+  "dur_ms": 23832,
+  "matched": 0.965
+ },
+ "D17-3_1.0": {
+  "day": 17,
+  "story": "D17-3",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Some animals are not easy to kill. Take the tardigrade, a very small animal that people also call the water bear. When life gets too bad, it lets 99 percent of the water out of its body and waits. Like this, it can live through cold down to minus 272 degrees, and up to 150 degrees. In 2007, people sent some tardigrades into space for 10 days, and many of them lived. But a small jellyfish, Turritopsis, may be even better at this. When it gets old or sick, its body goes back to the way it was when it was young. Then it starts its life again. It can do this again and again, so it may never die from getting old. But most of them still die, because other animals eat them.",
+  "bytes": 286704,
+  "dur_ms": 47784,
+  "matched": 0.925
+ },
+ "D17-3_0.8": {
+  "day": 17,
+  "story": "D17-3",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Some animals are not easy to kill. Take the tardigrade, a very small animal that people also call the water bear. When life gets too bad, it lets 99 percent of the water out of its body and waits. Like this, it can live through cold down to minus 272 degrees, and up to 150 degrees. In 2007, people sent some tardigrades into space for 10 days, and many of them lived. But a small jellyfish, Turritopsis, may be even better at this. When it gets old or sick, its body goes back to the way it was when it was young. Then it starts its life again. It can do this again and again, so it may never die from getting old. But most of them still die, because other animals eat them.",
+  "bytes": 358272,
+  "dur_ms": 59712,
+  "matched": 0.925
+ },
+ "D18-1_1.0": {
+  "day": 18,
+  "story": "D18-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Flamingos are birds that stand on just one leg for a long time. When a flamingo stands like this, its leg locks into place on its own. So it does not need to use its muscles, and it does not use much energy.",
+  "bytes": 83664,
+  "dur_ms": 13944,
+  "matched": 1.0
+ },
+ "D18-1_0.8": {
+  "day": 18,
+  "story": "D18-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Flamingos are birds that stand on just one leg for a long time. When a flamingo stands like this, its leg locks into place on its own. So it does not need to use its muscles, and it does not use much energy.",
+  "bytes": 104400,
+  "dur_ms": 17400,
+  "matched": 1.0
+ },
+ "D18-2_1.0": {
+  "day": 18,
+  "story": "D18-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In the ocean, there are places where small fish clean big fish. Big fish, even sharks, come to these places, open their mouths and keep very still. The small fish go inside their mouths and gills and eat the old skin and the small living things on them. And the big fish do not eat them, even when they are right inside their mouths.",
+  "bytes": 127584,
+  "dur_ms": 21264,
+  "matched": 1.0
+ },
+ "D18-2_0.8": {
+  "day": 18,
+  "story": "D18-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In the ocean, there are places where small fish clean big fish. Big fish, even sharks, come to these places, open their mouths and keep very still. The small fish go inside their mouths and gills and eat the old skin and the small living things on them. And the big fish do not eat them, even when they are right inside their mouths.",
+  "bytes": 159408,
+  "dur_ms": 26568,
+  "matched": 1.0
+ },
+ "D18-3_1.0": {
+  "day": 18,
+  "story": "D18-3",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "You blink about 15 to 20 times a minute, so up to 20,000 times a day. Each blink is very fast, but it does an important job. It moves tears over your eye and cleans it. Those tears help in another way too. The clear front part of your eye has no blood in it, so light can go through. Without blood, it gets its oxygen from the air, through the tears on it. Tears also help when you cut an onion. When you cut it, you open its cells, and they make a gas that goes into the air. When this gas touches your eyes, your eyes make more tears to wash it away. That is why cutting an onion can bring tears to your eyes.",
+  "bytes": 246096,
+  "dur_ms": 41016,
+  "matched": 1.0
+ },
+ "D18-3_0.8": {
+  "day": 18,
+  "story": "D18-3",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "You blink about 15 to 20 times a minute, so up to 20,000 times a day. Each blink is very fast, but it does an important job. It moves tears over your eye and cleans it. Those tears help in another way too. The clear front part of your eye has no blood in it, so light can go through. Without blood, it gets its oxygen from the air, through the tears on it. Tears also help when you cut an onion. When you cut it, you open its cells, and they make a gas that goes into the air. When this gas touches your eyes, your eyes make more tears to wash it away. That is why cutting an onion can bring tears to your eyes.",
+  "bytes": 307584,
+  "dur_ms": 51264,
+  "matched": 1.0
+ },
+ "D19-1_1.0": {
+  "day": 19,
+  "story": "D19-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "When you touch something hot, your hand moves away before you even feel the pain. That is because the message does not go to your brain first. It goes to your spine, and your spine sends a message right back to your arm: pull away. After that, the message gets to your brain, and that is when you feel the pain.",
+  "bytes": 117648,
+  "dur_ms": 19608,
+  "matched": 1.0
+ },
+ "D19-1_0.8": {
+  "day": 19,
+  "story": "D19-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "When you touch something hot, your hand moves away before you even feel the pain. That is because the message does not go to your brain first. It goes to your spine, and your spine sends a message right back to your arm: pull away. After that, the message gets to your brain, and that is when you feel the pain.",
+  "bytes": 147024,
+  "dur_ms": 24504,
+  "matched": 1.0
+ },
+ "D19-2_1.0": {
+  "day": 19,
+  "story": "D19-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In Shark Bay, Australia, there are rocks that are alive. Very small living things build them, a little at a time, so they grow very slowly. Rocks like these first grew on Earth about 3.5 billion years ago. The small living things in them are some of the oldest life on Earth. Living things like them also helped put oxygen into the air.",
+  "bytes": 133056,
+  "dur_ms": 22176,
+  "matched": 0.952
+ },
+ "D19-2_0.8": {
+  "day": 19,
+  "story": "D19-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In Shark Bay, Australia, there are rocks that are alive. Very small living things build them, a little at a time, so they grow very slowly. Rocks like these first grew on Earth about 3.5 billion years ago. The small living things in them are some of the oldest life on Earth. Living things like them also helped put oxygen into the air.",
+  "bytes": 166320,
+  "dur_ms": 27720,
+  "matched": 0.952
+ },
+ "D19-3_1.0": {
+  "day": 19,
+  "story": "D19-3",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Whales are very large, but they help some of the smallest living things in the sea. They eat deep down in the ocean, and then they come up to the top to poop. Their poop has iron in it, and it helps very small plants grow at the top of the sea. These small plants make about half of the oxygen in the world. Humpback whales also work as a team to get food. They swim in circles under a group of fish and blow bubbles. The bubbles go up like a net, and the fish cannot get out. Then the whales come up through the bubbles with their mouths open and eat a lot of fish. Even after a whale dies, it keeps giving. Its body goes all the way down into the deep sea. There, it is food for many animals for up to 100 years.",
+  "bytes": 276480,
+  "dur_ms": 46080,
+  "matched": 0.986
+ },
+ "D19-3_0.8": {
+  "day": 19,
+  "story": "D19-3",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Whales are very large, but they help some of the smallest living things in the sea. They eat deep down in the ocean, and then they come up to the top to poop. Their poop has iron in it, and it helps very small plants grow at the top of the sea. These small plants make about half of the oxygen in the world. Humpback whales also work as a team to get food. They swim in circles under a group of fish and blow bubbles. The bubbles go up like a net, and the fish cannot get out. Then the whales come up through the bubbles with their mouths open and eat a lot of fish. Even after a whale dies, it keeps giving. Its body goes all the way down into the deep sea. There, it is food for many animals for up to 100 years.",
+  "bytes": 345456,
+  "dur_ms": 57576,
+  "matched": 0.986
+ },
+ "D20-1_1.0": {
+  "day": 20,
+  "story": "D20-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In a very big fire, the hot air goes up fast, and the wind around it makes it turn. This makes a fire whirl, a line of fire that goes up into the air and turns around and around. It can get hotter than 1,000 degrees, and the biggest ones turn into fire tornadoes that can pull trees out of the ground.",
+  "bytes": 112608,
+  "dur_ms": 18768,
+  "matched": 0.968
+ },
+ "D20-1_0.8": {
+  "day": 20,
+  "story": "D20-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In a very big fire, the hot air goes up fast, and the wind around it makes it turn. This makes a fire whirl, a line of fire that goes up into the air and turns around and around. It can get hotter than 1,000 degrees, and the biggest ones turn into fire tornadoes that can pull trees out of the ground.",
+  "bytes": 140688,
+  "dur_ms": 23448,
+  "matched": 0.968
+ },
+ "D20-2_1.0": {
+  "day": 20,
+  "story": "D20-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "The Manchineel may be the most dangerous tree in the world. Every part of it has poison in it. If you stand under it when it rains, the water that runs off it can burn your skin. Its small fruits look like apples, but eating one can burn your mouth.",
+  "bytes": 95328,
+  "dur_ms": 15888,
+  "matched": 1.0
+ },
+ "D20-2_0.8": {
+  "day": 20,
+  "story": "D20-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "The Manchineel may be the most dangerous tree in the world. Every part of it has poison in it. If you stand under it when it rains, the water that runs off it can burn your skin. Its small fruits look like apples, but eating one can burn your mouth.",
+  "bytes": 119088,
+  "dur_ms": 19848,
+  "matched": 1.0
+ },
+ "D20-3_1.0": {
+  "day": 20,
+  "story": "D20-3",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Most people draw a rain drop like a tear, round at the bottom and pointed at the top. But real rain drops do not look like that. Small drops are round, like little balls. The air pushes on big drops as they fall, so they get flat on the bottom, like the bread of a hamburger. If a drop gets too big, it breaks into smaller drops. And sometimes, what falls from the sky is not only water. In a few places, fish and frogs come down with the rain. Strong winds over water can pull up small animals, carry them high into the clouds, and drop them far away. In Yoro, in Honduras, people say that it rains fish every year. Still, no one knows for sure how it happens there.",
+  "bytes": 270144,
+  "dur_ms": 45024,
+  "matched": 1.0
+ },
+ "D20-3_0.8": {
+  "day": 20,
+  "story": "D20-3",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Most people draw a rain drop like a tear, round at the bottom and pointed at the top. But real rain drops do not look like that. Small drops are round, like little balls. The air pushes on big drops as they fall, so they get flat on the bottom, like the bread of a hamburger. If a drop gets too big, it breaks into smaller drops. And sometimes, what falls from the sky is not only water. In a few places, fish and frogs come down with the rain. Strong winds over water can pull up small animals, carry them high into the clouds, and drop them far away. In Yoro, in Honduras, people say that it rains fish every year. Still, no one knows for sure how it happens there.",
+  "bytes": 337680,
+  "dur_ms": 56280,
+  "matched": 1.0
+ },
+ "D21-1_1.0": {
+  "day": 21,
+  "story": "D21-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In Antarctica, red water comes out of the ice, and it looks like blood. People call it Blood Falls. Under about 400 meters of ice, there is water that is full of salt and iron. This water has been under the ice for about 2 million years. When it comes out and meets the oxygen in the air, the iron in it turns red.",
+  "bytes": 129312,
+  "dur_ms": 21552,
+  "matched": 0.953
+ },
+ "D21-1_0.8": {
+  "day": 21,
+  "story": "D21-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In Antarctica, red water comes out of the ice, and it looks like blood. People call it Blood Falls. Under about 400 meters of ice, there is water that is full of salt and iron. This water has been under the ice for about 2 million years. When it comes out and meets the oxygen in the air, the iron in it turns red.",
+  "bytes": 161568,
+  "dur_ms": 26928,
+  "matched": 0.953
+ },
+ "D21-2_1.0": {
+  "day": 21,
+  "story": "D21-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Thailand's old flag was red, with a white elephant on it. In 1916, King Rama VI saw one of these flags hanging so that the elephant had its legs up in the air. So he made a new flag with red, white and blue lines. It looks the same even if you hang it the other way up. This is the flag that Thailand still uses today.",
+  "bytes": 132768,
+  "dur_ms": 22128,
+  "matched": 0.97
+ },
+ "D21-2_0.8": {
+  "day": 21,
+  "story": "D21-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Thailand's old flag was red, with a white elephant on it. In 1916, King Rama VI saw one of these flags hanging so that the elephant had its legs up in the air. So he made a new flag with red, white and blue lines. It looks the same even if you hang it the other way up. This is the flag that Thailand still uses today.",
+  "bytes": 165888,
+  "dur_ms": 27648,
+  "matched": 0.97
+ },
+ "D21-3_1.0": {
+  "day": 21,
+  "story": "D21-3",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "The planets next to us are stranger than you might think. Mars has a volcano, Olympus Mons, that is about 22 kilometers high. That is about two and a half times as high as Mount Everest. It is also about 600 kilometers wide, so its sides go up very slowly. If you stood on the top, you might not even know that you were on a mountain. Our own Moon has a surprise too. At its north pole, some places are always in shadow, and they can get as cold as minus 247 degrees. That is one of the coldest places that people have ever measured. Then there is Venus. Venus turns very slowly, and one turn takes 243 days on Earth. But its winds move at about 360 kilometers an hour, and they carry its clouds all the way around it in just 4 days.",
+  "bytes": 314064,
+  "dur_ms": 52344,
+  "matched": 0.959
+ },
+ "D21-3_0.8": {
+  "day": 21,
+  "story": "D21-3",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "The planets next to us are stranger than you might think. Mars has a volcano, Olympus Mons, that is about 22 kilometers high. That is about two and a half times as high as Mount Everest. It is also about 600 kilometers wide, so its sides go up very slowly. If you stood on the top, you might not even know that you were on a mountain. Our own Moon has a surprise too. At its north pole, some places are always in shadow, and they can get as cold as minus 247 degrees. That is one of the coldest places that people have ever measured. Then there is Venus. Venus turns very slowly, and one turn takes 243 days on Earth. But its winds move at about 360 kilometers an hour, and they carry its clouds all the way around it in just 4 days.",
+  "bytes": 392544,
+  "dur_ms": 65424,
+  "matched": 0.959
+ },
+ "D22-1_1.0": {
+  "day": 22,
+  "story": "D22-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In parts of Europe, the rain can come down red, and people call it blood rain. But it has nothing to do with blood. Strong winds carry red dust from the Sahara Desert high up into the air. When rain falls through this dust, it picks up the red color on its way down.",
+  "bytes": 103824,
+  "dur_ms": 17304,
+  "matched": 1.0
+ },
+ "D22-1_0.8": {
+  "day": 22,
+  "story": "D22-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In parts of Europe, the rain can come down red, and people call it blood rain. But it has nothing to do with blood. Strong winds carry red dust from the Sahara Desert high up into the air. When rain falls through this dust, it picks up the red color on its way down.",
+  "bytes": 129744,
+  "dur_ms": 21624,
+  "matched": 1.0
+ },
+ "D22-2_1.0": {
+  "day": 22,
+  "story": "D22-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Every year, the wind carries about 180 million tons of dust out of the Sahara. Much of it goes all the way across the Atlantic Ocean. About 27 million tons of it come down on the Amazon forest. It brings something the plants there need, so a desert helps a forest grow.",
+  "bytes": 112896,
+  "dur_ms": 18816,
+  "matched": 1.0
+ },
+ "D22-2_0.8": {
+  "day": 22,
+  "story": "D22-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Every year, the wind carries about 180 million tons of dust out of the Sahara. Much of it goes all the way across the Atlantic Ocean. About 27 million tons of it come down on the Amazon forest. It brings something the plants there need, so a desert helps a forest grow.",
+  "bytes": 140976,
+  "dur_ms": 23496,
+  "matched": 1.0
+ },
+ "D22-3_1.0": {
+  "day": 22,
+  "story": "D22-3",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "The biggest flower in the world does not smell good at all. It is Rafflesia, and it grows in the forests of Sumatra and Borneo. One flower can be about 1 meter wide and can weigh up to 11 kilograms. It has no leaves, no stem and no roots of its own. Instead, it lives on a vine and takes its food from it. When it opens, it actually smells like old, dead meat. That smell brings in flies, and the flies help it make seeds. The Titan Arum, another very big plant, plays the same trick. During the two days or so that it is open, it heats up to about 37 degrees, like a human body. The heat sends its bad smell high into the air, so flies can find it from far away.",
+  "bytes": 280368,
+  "dur_ms": 46728,
+  "matched": 0.985
+ },
+ "D22-3_0.8": {
+  "day": 22,
+  "story": "D22-3",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "The biggest flower in the world does not smell good at all. It is Rafflesia, and it grows in the forests of Sumatra and Borneo. One flower can be about 1 meter wide and can weigh up to 11 kilograms. It has no leaves, no stem and no roots of its own. Instead, it lives on a vine and takes its food from it. When it opens, it actually smells like old, dead meat. That smell brings in flies, and the flies help it make seeds. The Titan Arum, another very big plant, plays the same trick. During the two days or so that it is open, it heats up to about 37 degrees, like a human body. The heat sends its bad smell high into the air, so flies can find it from far away.",
+  "bytes": 350496,
+  "dur_ms": 58416,
+  "matched": 0.985
+ },
+ "D24-1_1.0": {
+  "day": 24,
+  "story": "D24-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Your heart beats about 100,000 times a day. In one life, that is about 3 billion times, and it never stops to rest. In that time, it moves about 200 million liters of blood through your body.",
+  "bytes": 83952,
+  "dur_ms": 13992,
+  "matched": 1.0
+ },
+ "D24-1_0.8": {
+  "day": 24,
+  "story": "D24-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Your heart beats about 100,000 times a day. In one life, that is about 3 billion times, and it never stops to rest. In that time, it moves about 200 million liters of blood through your body.",
+  "bytes": 104832,
+  "dur_ms": 17472,
+  "matched": 1.0
+ },
+ "D24-2_1.0": {
+  "day": 24,
+  "story": "D24-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "People made the first computer mouse out of wood. In 1964, Douglas Engelbart and his team built it in America. Under the wood, there were two metal wheels, and on top, there was one red button. They called it a mouse because the line coming out of its back looked like a tail.",
+  "bytes": 111168,
+  "dur_ms": 18528,
+  "matched": 0.962
+ },
+ "D24-2_0.8": {
+  "day": 24,
+  "story": "D24-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "People made the first computer mouse out of wood. In 1964, Douglas Engelbart and his team built it in America. Under the wood, there were two metal wheels, and on top, there was one red button. They called it a mouse because the line coming out of its back looked like a tail.",
+  "bytes": 138816,
+  "dur_ms": 23136,
+  "matched": 0.962
+ },
+ "D24-3_1.0": {
+  "day": 24,
+  "story": "D24-3",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Some computer words come from real stories. In 1947, Grace Hopper's team had a problem with a big computer at Harvard. Inside it, they found a real bug, a dead moth, and it stopped the machine from working. They took it out, and they wrote that it was the first real bug. People used the word bug for problems in machines before, but after this story, even more people used it. Then, in 1991, some people at Cambridge University got tired of going to the coffee pot and finding it empty. So they put a camera next to the pot and sent its picture to their computers. The picture was very small and not very clear, but it did the job. Now they could see the pot before they got up. That was the first webcam.",
+  "bytes": 286704,
+  "dur_ms": 47784,
+  "matched": 0.971
+ },
+ "D24-3_0.8": {
+  "day": 24,
+  "story": "D24-3",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Some computer words come from real stories. In 1947, Grace Hopper's team had a problem with a big computer at Harvard. Inside it, they found a real bug, a dead moth, and it stopped the machine from working. They took it out, and they wrote that it was the first real bug. People used the word bug for problems in machines before, but after this story, even more people used it. Then, in 1991, some people at Cambridge University got tired of going to the coffee pot and finding it empty. So they put a camera next to the pot and sent its picture to their computers. The picture was very small and not very clear, but it did the job. Now they could see the pot before they got up. That was the first webcam.",
+  "bytes": 358272,
+  "dur_ms": 59712,
+  "matched": 0.971
+ },
+ "D25-1_1.0": {
+  "day": 25,
+  "story": "D25-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In Delhi, India, there is an iron pillar that is about 7 meters high. People made it about 1,600 years ago, and it has stood outside in the rain since then. Old iron in the rain gets rust, but this pillar has very little. Something in this iron makes a kind of skin on the outside, and it keeps the rust away.",
+  "bytes": 126000,
+  "dur_ms": 21000,
+  "matched": 0.968
+ },
+ "D25-1_0.8": {
+  "day": 25,
+  "story": "D25-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In Delhi, India, there is an iron pillar that is about 7 meters high. People made it about 1,600 years ago, and it has stood outside in the rain since then. Old iron in the rain gets rust, but this pillar has very little. Something in this iron makes a kind of skin on the outside, and it keeps the rust away.",
+  "bytes": 157536,
+  "dur_ms": 26256,
+  "matched": 0.968
+ },
+ "D25-2_1.0": {
+  "day": 25,
+  "story": "D25-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Rain drops fall from clouds that can be more than 2 kilometers high. If there were no air, they could hit the ground at more than 300 kilometers an hour. But the air pushes back on each drop, so it cannot go faster than about 30 kilometers an hour. That is why a rain drop does not hurt when it hits you.",
+  "bytes": 115920,
+  "dur_ms": 19320,
+  "matched": 1.0
+ },
+ "D25-2_0.8": {
+  "day": 25,
+  "story": "D25-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Rain drops fall from clouds that can be more than 2 kilometers high. If there were no air, they could hit the ground at more than 300 kilometers an hour. But the air pushes back on each drop, so it cannot go faster than about 30 kilometers an hour. That is why a rain drop does not hurt when it hits you.",
+  "bytes": 144864,
+  "dur_ms": 24144,
+  "matched": 1.0
+ },
+ "D25-3_1.0": {
+  "day": 25,
+  "story": "D25-3",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "You do not have to go far from Thailand to see some very strange places. In Vietnam, there is a cave so big that a very tall building could fit inside it. In some places, the roof has fallen in, so light comes down into the cave. Because of this, there is a forest inside it, and the cave even makes its own clouds. In Cambodia, the Tonle Sap River does something that few rivers do. For part of the year, it carries water out of a lake and into the Mekong River. But when the big rains come, the Mekong gets so full that it pushes the water back, and the river runs the other way. Then the lake grows to about 5 times its size. And in the Philippines, there are more than 1,200 round hills. In the months without rain, their grass turns brown, so people call them the Chocolate Hills.",
+  "bytes": 307728,
+  "dur_ms": 51288,
+  "matched": 1.0
+ },
+ "D25-3_0.8": {
+  "day": 25,
+  "story": "D25-3",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "You do not have to go far from Thailand to see some very strange places. In Vietnam, there is a cave so big that a very tall building could fit inside it. In some places, the roof has fallen in, so light comes down into the cave. Because of this, there is a forest inside it, and the cave even makes its own clouds. In Cambodia, the Tonle Sap River does something that few rivers do. For part of the year, it carries water out of a lake and into the Mekong River. But when the big rains come, the Mekong gets so full that it pushes the water back, and the river runs the other way. Then the lake grows to about 5 times its size. And in the Philippines, there are more than 1,200 round hills. In the months without rain, their grass turns brown, so people call them the Chocolate Hills.",
+  "bytes": 384624,
+  "dur_ms": 64104,
+  "matched": 1.0
+ },
+ "D26-1_1.0": {
+  "day": 26,
+  "story": "D26-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "When a baby feels like it is falling, its body does something on its own. It throws its arms out, opens its hands, and then pulls its arms back in. Many babies also cry. Doctors call this the Moro reflex, and it goes away after a few months.",
+  "bytes": 102384,
+  "dur_ms": 17064,
+  "matched": 1.0
+ },
+ "D26-1_0.8": {
+  "day": 26,
+  "story": "D26-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "When a baby feels like it is falling, its body does something on its own. It throws its arms out, opens its hands, and then pulls its arms back in. Many babies also cry. Doctors call this the Moro reflex, and it goes away after a few months.",
+  "bytes": 127872,
+  "dur_ms": 21312,
+  "matched": 1.0
+ },
+ "D26-2_1.0": {
+  "day": 26,
+  "story": "D26-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In 1861, King Rama IV of Siam wrote a letter to the American president. He offered to send pairs of elephants to help with work and to carry things in America. By the time the letter arrived, Abraham Lincoln was the president. Lincoln thanked the king, but he said no, because the weather in America was not right for elephants.",
+  "bytes": 129024,
+  "dur_ms": 21504,
+  "matched": 0.967
+ },
+ "D26-2_0.8": {
+  "day": 26,
+  "story": "D26-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In 1861, King Rama IV of Siam wrote a letter to the American president. He offered to send pairs of elephants to help with work and to carry things in America. By the time the letter arrived, Abraham Lincoln was the president. Lincoln thanked the king, but he said no, because the weather in America was not right for elephants.",
+  "bytes": 161280,
+  "dur_ms": 26880,
+  "matched": 0.967
+ },
+ "D26-3_1.0": {
+  "day": 26,
+  "story": "D26-3",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Some lakes are pink, and it is not a trick of the light. Lake Hillier, on a small island off the coast of Australia, is bright pink all year. Even if you put its water in a glass, it still looks pink. The water is very salty, and very small living things that love salt give it its color. In India, there is a lake inside a big hole that a rock from space made a long time ago. Its name is Lonar Lake, and its water is usually green. But in 2020, the water turned pink in just a few days. That year, there was less water in the lake, so the water got saltier. Very small living things that love salt grew fast, and they changed the color of the whole lake. When the rains came back, the lake slowly turned green again.",
+  "bytes": 288144,
+  "dur_ms": 48024,
+  "matched": 0.986
+ },
+ "D26-3_0.8": {
+  "day": 26,
+  "story": "D26-3",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Some lakes are pink, and it is not a trick of the light. Lake Hillier, on a small island off the coast of Australia, is bright pink all year. Even if you put its water in a glass, it still looks pink. The water is very salty, and very small living things that love salt give it its color. In India, there is a lake inside a big hole that a rock from space made a long time ago. Its name is Lonar Lake, and its water is usually green. But in 2020, the water turned pink in just a few days. That year, there was less water in the lake, so the water got saltier. Very small living things that love salt grew fast, and they changed the color of the whole lake. When the rains came back, the lake slowly turned green again.",
+  "bytes": 360144,
+  "dur_ms": 60024,
+  "matched": 0.986
+ },
+ "D27-1_1.0": {
+  "day": 27,
+  "story": "D27-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In 1980, people were looking for oil under a lake in Louisiana. By mistake, they made a hole into a salt mine under the lake. The water went down the hole and turned in a big, fast circle. It pulled in boats, trees and land, and in a few hours, the lake was empty. No one died, and after that, water from the sea filled the lake again.",
+  "bytes": 139824,
+  "dur_ms": 23304,
+  "matched": 0.971
+ },
+ "D27-1_0.8": {
+  "day": 27,
+  "story": "D27-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In 1980, people were looking for oil under a lake in Louisiana. By mistake, they made a hole into a salt mine under the lake. The water went down the hole and turned in a big, fast circle. It pulled in boats, trees and land, and in a few hours, the lake was empty. No one died, and after that, water from the sea filled the lake again.",
+  "bytes": 174672,
+  "dur_ms": 29112,
+  "matched": 0.971
+ },
+ "D27-2_1.0": {
+  "day": 27,
+  "story": "D27-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "The platypus is already a very strange animal. It has a mouth like a duck, its babies come out of eggs, and some of them have poison. In 2020, people found one more surprise. Under UV light, its brown body shines blue and green, and no one knows why yet.",
+  "bytes": 109872,
+  "dur_ms": 18312,
+  "matched": 0.96
+ },
+ "D27-2_0.8": {
+  "day": 27,
+  "story": "D27-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "The platypus is already a very strange animal. It has a mouth like a duck, its babies come out of eggs, and some of them have poison. In 2020, people found one more surprise. Under UV light, its brown body shines blue and green, and no one knows why yet.",
+  "bytes": 137232,
+  "dur_ms": 22872,
+  "matched": 0.96
+ },
+ "D27-3_1.0": {
+  "day": 27,
+  "story": "D27-3",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "People have cared about their teeth for a very long time. More than 2,000 years ago, the Maya in Central America made small holes in their front teeth. Then they put pretty green stones into the holes. They did this to living people, and they did it without killing the tooth. In Egypt, people cleaned their teeth with a powder. They burned egg shells and parts of animals to make it. The powder was rough, so it took the dirt off their teeth. Today we know that the outside of a tooth is the hardest part of the human body. But it has no living cells, so it cannot grow back when it breaks. That is why you have to take care of it.",
+  "bytes": 241056,
+  "dur_ms": 40176,
+  "matched": 0.984
+ },
+ "D27-3_0.8": {
+  "day": 27,
+  "story": "D27-3",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "People have cared about their teeth for a very long time. More than 2,000 years ago, the Maya in Central America made small holes in their front teeth. Then they put pretty green stones into the holes. They did this to living people, and they did it without killing the tooth. In Egypt, people cleaned their teeth with a powder. They burned egg shells and parts of animals to make it. The powder was rough, so it took the dirt off their teeth. Today we know that the outside of a tooth is the hardest part of the human body. But it has no living cells, so it cannot grow back when it breaks. That is why you have to take care of it.",
+  "bytes": 301248,
+  "dur_ms": 50208,
+  "matched": 0.984
+ },
+ "D28-1_1.0": {
+  "day": 28,
+  "story": "D28-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "The narwhal is a whale with a long horn on its head. But it is not a horn at all. It is a tooth, and it grows out through the narwhal's lip. It can be up to 3 meters long. The tooth has millions of nerves in it, so it may help the narwhal feel the water around it.",
+  "bytes": 105696,
+  "dur_ms": 17616,
+  "matched": 1.0
+ },
+ "D28-1_0.8": {
+  "day": 28,
+  "story": "D28-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "The narwhal is a whale with a long horn on its head. But it is not a horn at all. It is a tooth, and it grows out through the narwhal's lip. It can be up to 3 meters long. The tooth has millions of nerves in it, so it may help the narwhal feel the water around it.",
+  "bytes": 132048,
+  "dur_ms": 22008,
+  "matched": 1.0
+ },
+ "D28-2_1.0": {
+  "day": 28,
+  "story": "D28-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In the Chinese city of Nanjing, people love to eat duck. Every year, they eat more than 100 million ducks. They cook them with salt, roast them, or cook them slowly in water. They use every part of the duck, and they even use the blood to make soup.",
+  "bytes": 102816,
+  "dur_ms": 17136,
+  "matched": 1.0
+ },
+ "D28-2_0.8": {
+  "day": 28,
+  "story": "D28-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In the Chinese city of Nanjing, people love to eat duck. Every year, they eat more than 100 million ducks. They cook them with salt, roast them, or cook them slowly in water. They use every part of the duck, and they even use the blood to make soup.",
+  "bytes": 128448,
+  "dur_ms": 21408,
+  "matched": 1.0
+ },
+ "D28-3_1.0": {
+  "day": 28,
+  "story": "D28-3",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Some old buildings last much longer than new ones. More than 2,000 years ago, the Romans built walls in the sea, and many of them still stand today. Their concrete had small white pieces of lime in it. When water gets into a crack, it mixes with the lime and makes new rock that fills the crack. So the concrete can fix its own cracks. In China, people used rice to build some parts of the Great Wall. They cooked rice into a soup, mixed it with lime, and put it between the stones. This made the wall very strong, and it kept water out. The city of Venice stands on millions of wooden posts. More than 500 years ago, people pushed them deep into the mud under the water. Wood usually rots, but there is very little air in the mud, so these posts are still there.",
+  "bytes": 301248,
+  "dur_ms": 50208,
+  "matched": 0.973
+ },
+ "D28-3_0.8": {
+  "day": 28,
+  "story": "D28-3",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Some old buildings last much longer than new ones. More than 2,000 years ago, the Romans built walls in the sea, and many of them still stand today. Their concrete had small white pieces of lime in it. When water gets into a crack, it mixes with the lime and makes new rock that fills the crack. So the concrete can fix its own cracks. In China, people used rice to build some parts of the Great Wall. They cooked rice into a soup, mixed it with lime, and put it between the stones. This made the wall very strong, and it kept water out. The city of Venice stands on millions of wooden posts. More than 500 years ago, people pushed them deep into the mud under the water. Wood usually rots, but there is very little air in the mud, so these posts are still there.",
+  "bytes": 376560,
+  "dur_ms": 62760,
+  "matched": 0.973
+ },
+ "D29-1_1.0": {
+  "day": 29,
+  "story": "D29-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In Cusco, Peru, there are huge old stone walls. Some of the stones weigh up to 125 tons. The Inca people cut and shaped each stone so it fit the stones next to it perfectly. They put nothing between the stones, but you cannot push even a piece of paper between them.",
+  "bytes": 113328,
+  "dur_ms": 18888,
+  "matched": 1.0
+ },
+ "D29-1_0.8": {
+  "day": 29,
+  "story": "D29-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In Cusco, Peru, there are huge old stone walls. Some of the stones weigh up to 125 tons. The Inca people cut and shaped each stone so it fit the stones next to it perfectly. They put nothing between the stones, but you cannot push even a piece of paper between them.",
+  "bytes": 141696,
+  "dur_ms": 23616,
+  "matched": 1.0
+ },
+ "D29-2_1.0": {
+  "day": 29,
+  "story": "D29-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In 1977, a radio telescope in America picked up a strong signal from space. It lasted 72 seconds. It looked just like a message that aliens might send. The scientist Jerry Ehman saw it on paper and wrote \"Wow!\" next to it. No one has ever heard the signal again, and no one knows where it came from.",
+  "bytes": 133920,
+  "dur_ms": 22320,
+  "matched": 0.931
+ },
+ "D29-2_0.8": {
+  "day": 29,
+  "story": "D29-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In 1977, a radio telescope in America picked up a strong signal from space. It lasted 72 seconds. It looked just like a message that aliens might send. The scientist Jerry Ehman saw it on paper and wrote \"Wow!\" next to it. No one has ever heard the signal again, and no one knows where it came from.",
+  "bytes": 167184,
+  "dur_ms": 27864,
+  "matched": 0.931
+ },
+ "D29-3_1.0": {
+  "day": 29,
+  "story": "D29-3",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "History is stranger than you think. The Great Pyramid in Egypt is about 4,500 years old. Cleopatra, the queen of Egypt, lived about 2,000 years ago. So she actually lived closer to the time of the iPhone than to the time when people built the pyramid. Here is another one. When people built the pyramids, some mammoths were still alive. Most mammoths died long before that. But a small group lived on an island in the cold Arctic Ocean until about 4,000 years ago. And one more: Oxford University is older than the Aztec Empire. People were already teaching at Oxford more than 900 years ago. The Aztecs started their empire in 1428, more than 300 years after that.",
+  "bytes": 289008,
+  "dur_ms": 48168,
+  "matched": 0.891
+ },
+ "D29-3_0.8": {
+  "day": 29,
+  "story": "D29-3",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "History is stranger than you think. The Great Pyramid in Egypt is about 4,500 years old. Cleopatra, the queen of Egypt, lived about 2,000 years ago. So she actually lived closer to the time of the iPhone than to the time when people built the pyramid. Here is another one. When people built the pyramids, some mammoths were still alive. Most mammoths died long before that. But a small group lived on an island in the cold Arctic Ocean until about 4,000 years ago. And one more: Oxford University is older than the Aztec Empire. People were already teaching at Oxford more than 900 years ago. The Aztecs started their empire in 1428, more than 300 years after that.",
+  "bytes": 361152,
+  "dur_ms": 60192,
+  "matched": 0.891
+ },
+ "D30-1_1.0": {
+  "day": 30,
+  "story": "D30-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Gobekli Tepe in Turkey has huge stone pillars, and they are more than 11,500 years old. Some of the stones are 6 meters tall and weigh up to 20 tons. People cut pictures of dangerous animals into them. They built it 6,000 years before Stonehenge, and even before people started to farm.",
+  "bytes": 122976,
+  "dur_ms": 20496,
+  "matched": 0.904
+ },
+ "D30-1_0.8": {
+  "day": 30,
+  "story": "D30-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Gobekli Tepe in Turkey has huge stone pillars, and they are more than 11,500 years old. Some of the stones are 6 meters tall and weigh up to 20 tons. People cut pictures of dangerous animals into them. They built it 6,000 years before Stonehenge, and even before people started to farm.",
+  "bytes": 153648,
+  "dur_ms": 25608,
+  "matched": 0.904
+ },
+ "D30-2_1.0": {
+  "day": 30,
+  "story": "D30-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Alaska is the American state that is farthest north, and it is also the one farthest west. But here is the strange part: it is also the one farthest east. Some of its islands go so far west that they cross the line in the middle of the map. On the other side of that line, the map is in the east, so those islands are in the east too.",
+  "bytes": 127872,
+  "dur_ms": 21312,
+  "matched": 1.0
+ },
+ "D30-2_0.8": {
+  "day": 30,
+  "story": "D30-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Alaska is the American state that is farthest north, and it is also the one farthest west. But here is the strange part: it is also the one farthest east. Some of its islands go so far west that they cross the line in the middle of the map. On the other side of that line, the map is in the east, so those islands are in the east too.",
+  "bytes": 159696,
+  "dur_ms": 26616,
+  "matched": 1.0
+ },
+ "D30-3_1.0": {
+  "day": 30,
+  "story": "D30-3",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Your body can move before your brain even thinks. When a doctor hits your leg just under the knee, your leg kicks up. The signal does not go to your brain. It goes to your back and comes right back to your leg, all in a tiny part of a second. Your ears do something fast too. When a sound is very loud, a tiny muscle in your ear pulls tight in much less than a second. This makes the sound less loud and protects your ears. And some people sneeze when they look at bright light from the sky. About one in four people do this. The signal from their eyes goes to the brain, but it also reaches a nerve next to it. That nerve controls the nose, so the nose feels like it needs to sneeze.",
+  "bytes": 268704,
+  "dur_ms": 44784,
+  "matched": 1.0
+ },
+ "D30-3_0.8": {
+  "day": 30,
+  "story": "D30-3",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Your body can move before your brain even thinks. When a doctor hits your leg just under the knee, your leg kicks up. The signal does not go to your brain. It goes to your back and comes right back to your leg, all in a tiny part of a second. Your ears do something fast too. When a sound is very loud, a tiny muscle in your ear pulls tight in much less than a second. This makes the sound less loud and protects your ears. And some people sneeze when they look at bright light from the sky. About one in four people do this. The signal from their eyes goes to the brain, but it also reaches a nerve next to it. That nerve controls the nose, so the nose feels like it needs to sneeze.",
+  "bytes": 335808,
+  "dur_ms": 55968,
+  "matched": 1.0
+ },
+ "D23-1_1.0": {
+  "day": 23,
+  "story": "D23-1",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "On Jupiter, there is a storm that is bigger than all of Earth. People call it the Great Red Spot. People have watched it for about 200 years, and maybe for more than 350. The wind in it can go faster than 400 kilometers an hour. But it is slowly getting smaller.",
+  "bytes": 114768,
+  "dur_ms": 19128,
+  "matched": 0.962
+ },
+ "D23-1_0.8": {
+  "day": 23,
+  "story": "D23-1",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "On Jupiter, there is a storm that is bigger than all of Earth. People call it the Great Red Spot. People have watched it for about 200 years, and maybe for more than 350. The wind in it can go faster than 400 kilometers an hour. But it is slowly getting smaller.",
+  "bytes": 143424,
+  "dur_ms": 23904,
+  "matched": 0.962
+ },
+ "D23-2_1.0": {
+  "day": 23,
+  "story": "D23-2",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "In Africa, some termites build houses that can be higher than a person. Inside, there are many tunnels, with holes at the top and on the sides. Wind and heat move air through the tunnels, so new air keeps coming in. People have used the same idea in a big building in Zimbabwe, and it uses very little energy.",
+  "bytes": 120240,
+  "dur_ms": 20040,
+  "matched": 1.0
+ },
+ "D23-2_0.8": {
+  "day": 23,
+  "story": "D23-2",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "In Africa, some termites build houses that can be higher than a person. Inside, there are many tunnels, with holes at the top and on the sides. Wind and heat move air through the tunnels, so new air keeps coming in. People have used the same idea in a big building in Zimbabwe, and it uses very little energy.",
+  "bytes": 150336,
+  "dur_ms": 25056,
+  "matched": 1.0
+ },
+ "D23-3_1.0": {
+  "day": 23,
+  "story": "D23-3",
+  "rate": 1.0,
+  "voice": "en-US-JennyNeural",
+  "text": "Some animals change the place where they live. Take the sea otter. It loves to eat sea urchins, small animals that have spikes all over them. Sea urchins eat kelp, a big plant that grows under the sea like a forest. When there are no otters, the urchins have too many babies and eat the kelp forests away. Then you only see rocks. So by eating urchins, otters keep the kelp forests alive. Beavers do something like this on land. They build dams of wood across rivers, so the water slows down and makes ponds. These ponds keep water in the ground, and the land around them stays wet and green. When a big fire comes, these green places do not burn much, so they can stop the fire.",
+  "bytes": 274896,
+  "dur_ms": 45816,
+  "matched": 1.0
+ },
+ "D23-3_0.8": {
+  "day": 23,
+  "story": "D23-3",
+  "rate": 0.8,
+  "voice": "en-US-JennyNeural",
+  "text": "Some animals change the place where they live. Take the sea otter. It loves to eat sea urchins, small animals that have spikes all over them. Sea urchins eat kelp, a big plant that grows under the sea like a forest. When there are no otters, the urchins have too many babies and eat the kelp forests away. Then you only see rocks. So by eating urchins, otters keep the kelp forests alive. Beavers do something like this on land. They build dams of wood across rivers, so the water slows down and makes ponds. These ponds keep water in the ground, and the land around them stays wet and green. When a big fire comes, these green places do not burn much, so they can stop the fire.",
+  "bytes": 343584,
+  "dur_ms": 57264,
+  "matched": 1.0
+ }
+}

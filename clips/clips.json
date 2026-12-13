@@ -1,0 +1,10907 @@
+{
+ "0444c5e98e24": {
+  "text": "city",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "097737c7d658": {
+  "text": "getting higher",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "0aefadadd3c2": {
+  "text": "same",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "0cc5c34f5d06": {
+  "text": "That's right!",
+  "rate": 1.0,
+  "kind": "nav:right"
+ },
+ "0eb6f3694702": {
+  "text": "get",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "11cfd2b33d90": {
+  "text": "world",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "11dcc9c0b528": {
+  "text": "You got it!",
+  "rate": 1.0,
+  "kind": "nav:right3"
+ },
+ "13c2cd061bc8": {
+  "text": "not seem like much",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "15970934635c": {
+  "text": "so",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "15a6bd19a1bd": {
+  "text": "so",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "25abf2e7973e": {
+  "text": "into",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "25f0cf877dd5": {
+  "text": "one side , the other side",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "2660b1f05cee": {
+  "text": "little",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "26a60475b42a": {
+  "text": "a little more",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "26f5962838bf": {
+  "text": "Level up!",
+  "rate": 1.0,
+  "kind": "nav:level_up"
+ },
+ "2869c1e88539": {
+  "text": "every",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "2ccc600f91cb": {
+  "text": "keep moving",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "2d451e0dad33": {
+  "text": "seem",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "2e0cf2a5527a": {
+  "text": "only",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "2e2f21fa12d0": {
+  "text": "There are no bridges between the two sides.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "2f32cf09880a": {
+  "text": "not seem like much",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "30ca4f73a05a": {
+  "text": "over the water",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "31f082d04902": {
+  "text": "keep moving",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "32b1d4657b51": {
+  "text": "it",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "33543d266f68": {
+  "text": "You kept your streak going!",
+  "rate": 1.0,
+  "kind": "nav:streak"
+ },
+ "33629bd1bf38": {
+  "text": "stop",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "33c466a99ede": {
+  "text": "still",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "33e841e4ad46": {
+  "text": "about",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3731e456a765": {
+  "text": "at",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "38116a3e8b3d": {
+  "text": "water",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "39b254d0155d": {
+  "text": "high",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3b54bfdfb0a7": {
+  "text": "at the same time",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "3c4b5efcccd0": {
+  "text": "Here it is, a little slower.",
+  "rate": 1.0,
+  "kind": "nav:slow"
+ },
+ "3cafc21e94b9": {
+  "text": "Is this you?",
+  "rate": 1.0,
+  "kind": "nav:hello_name"
+ },
+ "3f3ac9420f0b": {
+  "text": "never",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "40339f3a6726": {
+  "text": "See you next time!",
+  "rate": 1.0,
+  "kind": "nav:goodbye"
+ },
+ "41c778f358c3": {
+  "text": "a",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "4531e6866795": {
+  "text": "like",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "455e5c6dca7c": {
+  "text": "one",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "45ccf71aa458": {
+  "text": "move",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "4719c7b7eccd": {
+  "text": "You have a new message.",
+  "rate": 1.0,
+  "kind": "nav:new_message"
+ },
+ "490e563f9f57": {
+  "text": "as",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "492103211381": {
+  "text": "high",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "4ea14fcc0fb1": {
+  "text": "You finished today's reading. See you tomorrow!",
+  "rate": 1.0,
+  "kind": "nav:day_done"
+ },
+ "4f77039eda96": {
+  "text": "on",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "501e476661d1": {
+  "text": "Nice work!",
+  "rate": 1.0,
+  "kind": "nav:right2"
+ },
+ "52207866b5c1": {
+  "text": "be",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "551599e92095": {
+  "text": "join",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "563866cb157f": {
+  "text": "up",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "56eb9b3f5685": {
+  "text": "that",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "5a96577fb195": {
+  "text": "under",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5ae598e64a79": {
+  "text": "every",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5d8337f72ed4": {
+  "text": "stop",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "5e1f92b85c79": {
+  "text": "but",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5ebc65a00563": {
+  "text": "world",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "5f19810fc386": {
+  "text": "tunnel",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5f31ce7054a5": {
+  "text": "little",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "5f77deab8fe5": {
+  "text": "Your message was sent to your teacher.",
+  "rate": 1.0,
+  "kind": "nav:ask"
+ },
+ "5f8a66cd0624": {
+  "text": "other",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "6016796e63f2": {
+  "text": "on",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "611e66276776": {
+  "text": "like",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "63008a25cf1c": {
+  "text": "but",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "668ee725ea96": {
+  "text": "Let's listen one more time.",
+  "rate": 1.0,
+  "kind": "nav:again"
+ },
+ "687af65602c9": {
+  "text": "into",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "69014ea0f785": {
+  "text": "side",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "692b37df3850": {
+  "text": "other",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "699102f8d06e": {
+  "text": "join",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "6b1c07adce6f": {
+  "text": "as",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "6bc103ba1ded": {
+  "text": "it",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "6c687d231fcf": {
+  "text": "India is moving away from Asia.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "6d1c62e66776": {
+  "text": "a little more",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "6d75752c1bab": {
+  "text": "part",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "6dda0bdfe095": {
+  "text": "There is no water between the two sides.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "6fb722243a3d": {
+  "text": "much",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "70168ba4dc74": {
+  "text": "and",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "709d73099461": {
+  "text": "never",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "70e8bb2ef18e": {
+  "text": "two",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "7420af5f471b": {
+  "text": "Not quite. Try again.",
+  "rate": 1.0,
+  "kind": "nav:wrong"
+ },
+ "7844515f44a5": {
+  "text": "Mount Everest grows about 4 millimeters every year.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "7910195f92e8": {
+  "text": "a",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "7ba8b340a242": {
+  "text": "the",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "7bf00b8a552a": {
+  "text": "Welcome back!",
+  "rate": 1.0,
+  "kind": "nav:welcome"
+ },
+ "7d37a1301fe9": {
+  "text": "at the same time",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "8391c4c60ffc": {
+  "text": "mountain",
+  "rate": 0.8,
+  "kind": "label"
+ },
+ "842cd9a7f143": {
+  "text": "tunnel",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "84f3639f9f32": {
+  "text": "side",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "86745d79bb33": {
+  "text": "push",
+  "rate": 0.8,
+  "kind": "label"
+ },
+ "8de91b4610f9": {
+  "text": "Istanbul is in only one part of the world.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "8e50e21538bf": {
+  "text": "over",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "8ec2bca70a1e": {
+  "text": "the",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "933e31cc666c": {
+  "text": "time",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "93cef8addf4a": {
+  "text": "may",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "9426dbe9ccad": {
+  "text": "True or false?",
+  "rate": 1.0,
+  "kind": "nav:true_false"
+ },
+ "94bebef7844d": {
+  "text": "about",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "9574b091d39d": {
+  "text": "still",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "959178aaaea1": {
+  "text": "sit",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "962c0a0c527b": {
+  "text": "because",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "98c09a85b8ed": {
+  "text": "one",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "998ddab8f928": {
+  "text": "Almost. Have another look.",
+  "rate": 1.0,
+  "kind": "nav:wrong2"
+ },
+ "9a94ecd23500": {
+  "text": "seem",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "9ca2d5416eab": {
+  "text": "of",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "9dd322470c47": {
+  "text": "they",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "9fcc1ede9993": {
+  "text": "between",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "a0e639c9f74d": {
+  "text": "Everest is the highest mountain on Earth.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "a714ae230d9e": {
+  "text": "keep",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "ab77f460054e": {
+  "text": "between",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "ae368023e77d": {
+  "text": "Match each word with its meaning.",
+  "rate": 1.0,
+  "kind": "nav:match"
+ },
+ "b3777a50974e": {
+  "text": "Tap a word to see what it means.",
+  "rate": 1.0,
+  "kind": "nav:tap_word"
+ },
+ "b4a5b9dc4444": {
+  "text": "two",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "b5b9ad7a2e0f": {
+  "text": "mountain",
+  "rate": 1.0,
+  "kind": "label"
+ },
+ "b6526a32c163": {
+  "text": "Mount Everest is still growing.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "b6f229397e68": {
+  "text": "water",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "b90f7e355d3e": {
+  "text": "in",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "b9864143291f": {
+  "text": "one side , the other side",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "bab71a0618b5": {
+  "text": "over the water",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "bbfc372bf2c5": {
+  "text": "and",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "bd2c1690072e": {
+  "text": "sit",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "c0ae1d09af36": {
+  "text": "be",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c13be4b049bf": {
+  "text": "Mission complete!",
+  "rate": 1.0,
+  "kind": "nav:mission"
+ },
+ "c208b8b14afa": {
+  "text": "more",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "c545607a58a0": {
+  "text": "up",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c5f289c1cbc1": {
+  "text": "much",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c656f3104917": {
+  "text": "Here is today's reading.",
+  "rate": 1.0,
+  "kind": "nav:today"
+ },
+ "c7b493110e81": {
+  "text": "time",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c8381579815c": {
+  "text": "over",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c962787475ad": {
+  "text": "Choose the word that fits.",
+  "rate": 1.0,
+  "kind": "nav:cloze"
+ },
+ "c98e23f1ea56": {
+  "text": "push",
+  "rate": 1.0,
+  "kind": "label"
+ },
+ "c9b93392868b": {
+  "text": "Time for a quick review.",
+  "rate": 1.0,
+  "kind": "nav:review"
+ },
+ "ca2168c89148": {
+  "text": "in",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "ccc9b5e08836": {
+  "text": "year",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d0d36767040e": {
+  "text": "move",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d16dbbc0902b": {
+  "text": "at",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d3111510203c": {
+  "text": "that",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d578503ff7bf": {
+  "text": "big",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d7a9d2ebde55": {
+  "text": "only",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d966f74ce65f": {
+  "text": "Here are some language notes.",
+  "rate": 1.0,
+  "kind": "nav:notes"
+ },
+ "dc0184f5f6fa": {
+  "text": "grow",
+  "rate": 0.8,
+  "kind": "label"
+ },
+ "dd58b2cf16cb": {
+  "text": "Listen and read along.",
+  "rate": 1.0,
+  "kind": "nav:listen_first"
+ },
+ "decff6195ade": {
+  "text": "same",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e609810f506f": {
+  "text": "more",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e98873f6b245": {
+  "text": "because",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "ec51cd5ca809": {
+  "text": "bridge",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "ecca66ca212a": {
+  "text": "big",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "ee692dc983f2": {
+  "text": "One side of Istanbul is in Europe, and the other side is in Asia.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "ef79b005a529": {
+  "text": "bridge",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "f03431555df7": {
+  "text": "of",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f260b405f92a": {
+  "text": "city",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f2a0ae7120f6": {
+  "text": "part",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f39e9765acb4": {
+  "text": "under",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "f49271005eda": {
+  "text": "keep",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f5cac16b8caa": {
+  "text": "Great job! You finished the story.",
+  "rate": 1.0,
+  "kind": "nav:story_done"
+ },
+ "f6705154238f": {
+  "text": "grow",
+  "rate": 1.0,
+  "kind": "label"
+ },
+ "f72d158fa9b6": {
+  "text": "getting higher",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "f7ed804cb1c8": {
+  "text": "may",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f8273f7a6e31": {
+  "text": "Here are some useful phrases.",
+  "rate": 1.0,
+  "kind": "nav:phrases"
+ },
+ "f92a75d75a1f": {
+  "text": "not",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "faa55c4f9398": {
+  "text": "they",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "fabf2b1ec323": {
+  "text": "Now let's check what you read.",
+  "rate": 1.0,
+  "kind": "nav:quiz_start"
+ },
+ "fc37ac4b4ffc": {
+  "text": "not",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "fd39b5f6ed74": {
+  "text": "Review done. Well done!",
+  "rate": 1.0,
+  "kind": "nav:review_done"
+ },
+ "fe4c6ad2ac4f": {
+  "text": "year",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "ff47ea053236": {
+  "text": "get",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "ffff2e31515a": {
+  "text": "Five in a row! Bonus coins!",
+  "rate": 1.0,
+  "kind": "nav:combo"
+ },
+ "00127410eb61": {
+  "text": "just by",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "002da4cf1913": {
+  "text": "Each blink is very slow.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "003703540957": {
+  "text": "skeleton",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "0047dbd78441": {
+  "text": "hang",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "0079eb5c7793": {
+  "text": "brown",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "007b5f7849bf": {
+  "text": "goes on",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "00ca8b4ebe1f": {
+  "text": "turn into",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "00cb84f00b60": {
+  "text": "flat",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "012794798979": {
+  "text": "have to go up",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "01459b11aa9e": {
+  "text": "month",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "015af43bd339": {
+  "text": "send messages",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "0160b80ee75b": {
+  "text": "before",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "01616305684d": {
+  "text": "here it is",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "018006d346ea": {
+  "text": "webcam",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "01bbf003dde0": {
+  "text": "which",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "01c1dc78aa93": {
+  "text": "ago",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "01e87a5afa13": {
+  "text": "in that time",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "021e3f21e3eb": {
+  "text": "from the first day",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "023025eabffe": {
+  "text": "from",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "0258f8b08506": {
+  "text": "sneeze",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "0280eca2cd1e": {
+  "text": "up in the air",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "02b9edbd02a1": {
+  "text": "The small leaves only move at night.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "02d8d8ad7ec8": {
+  "text": "stand on one leg",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "02d93727beb5": {
+  "text": "rust",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "031dfe10f12e": {
+  "text": "something",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "03a7da5e47c2": {
+  "text": "change",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "03cb582eac63": {
+  "text": "system",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "03d121bc7f6d": {
+  "text": "his team",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "03d53d52a021": {
+  "text": "times a minute",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "03ea79a18977": {
+  "text": "The water of Lonar Lake is usually green.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "0415003b1f8a": {
+  "text": "Its fruits are good to eat.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "043891b6becb": {
+  "text": "Doai station is in a big city.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "0447fbe71db2": {
+  "text": "farthest north",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "045a0c42c87e": {
+  "text": "keeps the rust away",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "04618105222b": {
+  "text": "tail",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "046c3306c782": {
+  "text": "took the dirt off",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "048efe7175b3": {
+  "text": "fit",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "04ab5524f8ed": {
+  "text": "spine",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "04ae7beb9663": {
+  "text": "from high up",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "04ba52941ef3": {
+  "text": "The lightning happens in a desert.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "04d50b536343": {
+  "text": "millions of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "04dc80a80037": {
+  "text": "rain",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "04e6806b639a": {
+  "text": "Under UV light, its body shines red.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "04ea4a71c97a": {
+  "text": "plays the same trick",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "04f1beebdac2": {
+  "text": "one of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "052206ad7535": {
+  "text": "try",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "054a0251da43": {
+  "text": "slows down",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "0614be017e60": {
+  "text": "The water under the ice is full of salt and iron.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "06251e061a47": {
+  "text": "under UV light",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "0625fe3a3540": {
+  "text": "plant",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "062885aa02ef": {
+  "text": "week",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "0639093675d9": {
+  "text": "not easy to kill",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "0672dd5026be": {
+  "text": "high up into the air",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "068e2770dd09": {
+  "text": "The fire at Kawah Ijen only burns in the day.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "069083519303": {
+  "text": "again",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "069328568fb8": {
+  "text": "look",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "06a56472f165": {
+  "text": "open their mouths",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "06b099376901": {
+  "text": "too fast",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "06b1da6dddd9": {
+  "text": "idea",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "06c4cb62b40e": {
+  "text": "live through",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "06d888097f20": {
+  "text": "mint",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "06dc5889b285": {
+  "text": "each other",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "06f2bfd03f02": {
+  "text": "The clear front part of your eye has a lot of blood in it.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "07427e66ece7": {
+  "text": "send messages",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "077b87b40398": {
+  "text": "on its own",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "07af2fa0130e": {
+  "text": "loves to eat",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "07b6eb8be2f5": {
+  "text": "heart",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "07e377eb4d01": {
+  "text": "urchin",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "0811eef19764": {
+  "text": "rocks that are alive",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "083c44931ad9": {
+  "text": "in just a few seconds",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "08911ed50864": {
+  "text": "over time",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "08bb621071e7": {
+  "text": "the same idea",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "08bbeb63d13f": {
+  "text": "middle",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "08c16dcf7f81": {
+  "text": "stem",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "08c7db67a5d8": {
+  "text": "leave",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "0926ecccd3e6": {
+  "text": "Some of its islands cross the line in the middle of the map.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "09370b1f3a50": {
+  "text": "keep the kelp forests alive",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "09b90e0dfada": {
+  "text": "warm",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "0a2ad8ec6f75": {
+  "text": "voice",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "0a5ac813ef78": {
+  "text": "flat",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "0a6b6620c383": {
+  "text": "north",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "0a6c9fc9adb1": {
+  "text": "voice",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "0a8c43c8903c": {
+  "text": "soup",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "0ab1bf2b157f": {
+  "text": "People made a hole into a salt mine by mistake.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "0accaa16342c": {
+  "text": "queen",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "0acd039b4815": {
+  "text": "under the ground",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "0b1900957540": {
+  "text": "inside it",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "0b7390eccfa8": {
+  "text": "mint",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "0bd3fe6b0180": {
+  "text": "you",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "0bd679407db8": {
+  "text": "university",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "0c004227ba2a": {
+  "text": "fast",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "0c106295b064": {
+  "text": "from far away",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "0c85c88a741f": {
+  "text": "outside",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "0c8d99103a5c": {
+  "text": "thank",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "0ca0bbd1a88d": {
+  "text": "after that",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "0ca823b65f65": {
+  "text": "moon",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "0cba68b834dd": {
+  "text": "by mistake",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "0cc175e0c92d": {
+  "text": "important",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "0cc20b2bd6bd": {
+  "text": "The trains stop in a long tunnel.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "0cc5ffae91dc": {
+  "text": "tear",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "0d307a2949e9": {
+  "text": "well",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "0d50d92ae08b": {
+  "text": "too",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "0d520732f35e": {
+  "text": "pot",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "0d67536f5a93": {
+  "text": "made out of wood",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "0d6c699312d8": {
+  "text": "valley",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "0d8cf09cf15d": {
+  "text": "play",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "0dd8c81bf5a7": {
+  "text": "rain",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "0ded7b5a0d6a": {
+  "text": "on top",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "0dfde50e4fa1": {
+  "text": "night",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "0dffb2c7ad73": {
+  "text": "way",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "0e3b8a5dfc03": {
+  "text": "Rafflesia has big leaves and long roots.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "0e407dfef185": {
+  "text": "higher than a person",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "0e68deb10dbe": {
+  "text": "in its place",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "0e6d1f414308": {
+  "text": "pyramid",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "0ebeed6ac2e8": {
+  "text": "alive",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "0ec22fba5e5c": {
+  "text": "go after",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "0ecef9a70e90": {
+  "text": "as high as",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "0ef7ff03705c": {
+  "text": "two times as much as",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "0f0c67ec235c": {
+  "text": "lot",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "0f2068ab50d6": {
+  "text": "back",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "0f2502c539d3": {
+  "text": "gill",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "0f8889759fcd": {
+  "text": "grows out through",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "0f8f7d428513": {
+  "text": "scientist",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "0f92537b1bcd": {
+  "text": "comes out of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "0fd39b98e1f3": {
+  "text": "The smell of these flowers is very good.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "102498deab76": {
+  "text": "ball",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "103bc43171e6": {
+  "text": "the one farthest east",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "104ec9c58ce3": {
+  "text": "duck",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "1056ef6a7df8": {
+  "text": "kilometers an hour",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "1058235bc013": {
+  "text": "brings in",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "10a75fd5a530": {
+  "text": "here is the strange part",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "10ab3ff9d46a": {
+  "text": "radio",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "10af4aef5dcd": {
+  "text": "the same way",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "10b68e092cde": {
+  "text": "outside",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "10d6f718816a": {
+  "text": "The frog does not live after the winter.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "10d78dc3a19b": {
+  "text": "The Lyrebird can sound like a camera.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "111f36f138fb": {
+  "text": "land",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "11234147ff07": {
+  "text": "every year",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "113d66025bd7": {
+  "text": "wash it away",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "119c62f50169": {
+  "text": "took it out",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "11c20cde9fa3": {
+  "text": "why",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "11ca16147181": {
+  "text": "blink",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "11e2ff9d1989": {
+  "text": "times a day",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "11f1f1519072": {
+  "text": "american",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "12183f1c7c73": {
+  "text": "stay",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "123c7b639ea0": {
+  "text": "his team",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "126ede1896ba": {
+  "text": "far",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "12abe72a4a1c": {
+  "text": "front",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "12fbc14b5a2e": {
+  "text": "from the first day",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "130505c7fa78": {
+  "text": "bug",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "13335e6ea5f6": {
+  "text": "eye",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "133cc9ba5acc": {
+  "text": "both",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "134389eb1b4b": {
+  "text": "too fast",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "13caf5fba8d9": {
+  "text": "bud",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "1403104a8a76": {
+  "text": "will",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "141a6b1d8e33": {
+  "text": "moves away",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "141f16945e8a": {
+  "text": "kill",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "1421152d2467": {
+  "text": "station",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "1489212135c2": {
+  "text": "locks into place",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "14996007cff6": {
+  "text": "three",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "14a373b307fa": {
+  "text": "because of this",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "14a5c22d13f5": {
+  "text": "right inside",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "14ee0080133d": {
+  "text": "a trick of the light",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "151e5dd5ea55": {
+  "text": "always",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "151f0350df64": {
+  "text": "A fire whirl is cold.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "153aa85488b1": {
+  "text": "It had three buttons.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "1544968119ec": {
+  "text": "king",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "15645fd5bfae": {
+  "text": "planet",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "1566e0679a64": {
+  "text": "ear",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "15a304fcb636": {
+  "text": "computer",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "15c62c157cb6": {
+  "text": "earthquake",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "1619312c461c": {
+  "text": "The rocks move a long way every day.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "162111ebc012": {
+  "text": "in a few hours",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "162ddf7495f7": {
+  "text": "minute",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "1633d97858cd": {
+  "text": "your",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "1659379b51f5": {
+  "text": "a tiny part of a second",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "16d5e50c5c10": {
+  "text": "This bacteria is up to 1 centimeter long.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "1708aed36164": {
+  "text": "no one works there",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "1745d63df1dd": {
+  "text": "talk",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "17462cd5851c": {
+  "text": "history",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "178b1c82bfef": {
+  "text": "not right for",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "1791ba85f322": {
+  "text": "ever",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "17f68222b9bb": {
+  "text": "No one lives on the island.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "1808cb8492a4": {
+  "text": "had a problem with",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "1854703f65e9": {
+  "text": "when",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "18839432a8d2": {
+  "text": "Humpback whales never work as a team.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "18a3c648fb23": {
+  "text": "Every tree in Pando is a different kind of tree.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "18bb9db812cb": {
+  "text": "can",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "18c380e0cd49": {
+  "text": "went down the hole",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "18d36db3ef4f": {
+  "text": "wait",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "18d714ec5f76": {
+  "text": "Your body sends more blood to your heart and brain.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "191cfa0e3e10": {
+  "text": "as big as before",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "1920fe8cf8aa": {
+  "text": "shadow",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "192aac51aefa": {
+  "text": "all the way around",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "196c0f5b97b4": {
+  "text": "where",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "19be4e17cbda": {
+  "text": "if",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "19d997ef2752": {
+  "text": "step",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "19e01cd562dd": {
+  "text": "fly",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "19f38ef4bc1f": {
+  "text": "blood",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "1a3f56a2d7ab": {
+  "text": "does not stop there",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "1a48569178dc": {
+  "text": "bad",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "1a8aa8d8c99b": {
+  "text": "boat",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "1aaa0687868a": {
+  "text": "their",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "1aaac42f2709": {
+  "text": "down to",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "1abaf7918cfb": {
+  "text": "so far west that",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "1ac8b18f5fb3": {
+  "text": "gill",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "1ac95cc59bc5": {
+  "text": "cut",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "1ae0ff9b949a": {
+  "text": "circle",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "1ae4af55a80b": {
+  "text": "hotter than",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "1b037dd96932": {
+  "text": "here it is",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "1b155a3258fe": {
+  "text": "all in one building",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "1b480731420a": {
+  "text": "a lot of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "1b4c9473c66a": {
+  "text": "piece",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "1b536d00d13b": {
+  "text": "The pillar has stood outside in the rain.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "1b96ed30b210": {
+  "text": "rest",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "1c56999a0dee": {
+  "text": "cold",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "1c67058e68ec": {
+  "text": "happen",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "1c7345169ac3": {
+  "text": "for a while",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "1cacd39484db": {
+  "text": "any colder",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "1cb87c6d8afb": {
+  "text": "not at all",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "1cee3de938a3": {
+  "text": "round",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "1d023686552b": {
+  "text": "because of this",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "1d291d5b56c9": {
+  "text": "love to eat",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "1d45e0d9c375": {
+  "text": "whole",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "1d65c4afc992": {
+  "text": "runs down the mountain",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "1df1155bc857": {
+  "text": "cloud",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "1df4151669a2": {
+  "text": "work as a team",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "1e25aea75ab7": {
+  "text": "driver",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "1e7f60e2b7aa": {
+  "text": "kind",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "1e9677b6813a": {
+  "text": "smell",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "1eb6b7b4e11f": {
+  "text": "take",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "1ee6db988d46": {
+  "text": "west",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "1ef04d481ece": {
+  "text": "blow bubbles",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "1f1ed54f956c": {
+  "text": "flamingo",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "1f5015a721e5": {
+  "text": "cared about",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "1fad6def60f5": {
+  "text": "empty",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "1fc1d22aaf62": {
+  "text": "inside it",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "1fc90a3cfaf0": {
+  "text": "pulls its arms back in",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "1fdeebc55a37": {
+  "text": "A flamingo needs strong muscles to stand on one leg.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "1fdffd94c8df": {
+  "text": "said no",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "1fea7e96ab00": {
+  "text": "a world record",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "20347f7a0a2f": {
+  "text": "because of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "20354faa0cc3": {
+  "text": "teach",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "208a77559e3d": {
+  "text": "5 times its size",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "20a780692862": {
+  "text": "acid",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "20af46bf86a0": {
+  "text": "the island of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "20b009047bbc": {
+  "text": "ocean",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "20bb2b647e26": {
+  "text": "came from",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "20f8b3be4c18": {
+  "text": "space",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "2109181e1bd2": {
+  "text": "for a few seconds",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "210aed04ae79": {
+  "text": "ago",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "214d72fc6985": {
+  "text": "knee",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "2161190cd8cd": {
+  "text": "find",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "2171a5e1a124": {
+  "text": "Some of the stones are 6 meters tall.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "2184fdafac0f": {
+  "text": "have watched it for",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "219a04611261": {
+  "text": "started to farm",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "21be05ee8499": {
+  "text": "the time of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "21d09293df1a": {
+  "text": "Babies learn this from their mother.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "220317aec05c": {
+  "text": "sky",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "221053e878ba": {
+  "text": "the Great Wall",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "224bc39a86b9": {
+  "text": "care",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "224f302f7338": {
+  "text": "flag",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "22597b86b90a": {
+  "text": "a lot of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "2267de0f3813": {
+  "text": "wash",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "228a970474f9": {
+  "text": "picture",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "2292290ac68f": {
+  "text": "Mint has ice in it.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "229760a390c0": {
+  "text": "small",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "22ae8fecfac6": {
+  "text": "with",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "22f514f8bf33": {
+  "text": "get flat",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "22f5d0eeb8c0": {
+  "text": "a small part of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "22fdcb81b0df": {
+  "text": "When a flamingo stands like this, its leg locks into place.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "231c77637402": {
+  "text": "all the time",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "233c74296f1b": {
+  "text": "Your body sends more blood to your arms and legs.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "234adbfccbd4": {
+  "text": "goes up fast",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "237cbd97419a": {
+  "text": "reach",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "2386447e2094": {
+  "text": "all that time",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "23baaec138c6": {
+  "text": "offered to send",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "23d6f0f9920c": {
+  "text": "word",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "23eedeae4d77": {
+  "text": "nerve",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "240a157be0b9": {
+  "text": "one of the coldest places",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "241084b49770": {
+  "text": "There are no holes in the termite house.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "242b50176320": {
+  "text": "just under the knee",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "24480a3dbc53": {
+  "text": "dirt",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "245223ea4667": {
+  "text": "round at the bottom",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "2455a1ee6a5a": {
+  "text": "came from",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "2457ddb00e01": {
+  "text": "The ants live in big spikes on the tree.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "24c96b8b1937": {
+  "text": "the Great Wall",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "24d59d59ca40": {
+  "text": "sometimes",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "2530798b403f": {
+  "text": "come up",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "2552021962ce": {
+  "text": "state",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "2561337d5315": {
+  "text": "The road really goes up.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "256789e2be2d": {
+  "text": "thing",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "25706457fb3f": {
+  "text": "bread",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "25931ee07903": {
+  "text": "top",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "25b63a1ad958": {
+  "text": "some of the stones",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "25bf6a770b3e": {
+  "text": "mistake",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "25e98d01c38e": {
+  "text": "crack",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "25e9ea2a3186": {
+  "text": "turns brown",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "2606aae47a25": {
+  "text": "whistle",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "262916929c1f": {
+  "text": "start",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "262fc1e3b70e": {
+  "text": "boat",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "263ce9770e5b": {
+  "text": "ever",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "26c0390ae1e3": {
+  "text": "drop",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "26cd4f5e222d": {
+  "text": "bubble",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "26cdf4f02d98": {
+  "text": "kick",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "26e7beb0777c": {
+  "text": "pay it back",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "26f965cd2168": {
+  "text": "new",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "270f283ec33d": {
+  "text": "go deep into",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "271d449dac73": {
+  "text": "throws its arms out",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "2726099d6c25": {
+  "text": "as big as",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "2727c4c5b41c": {
+  "text": "comes out of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "279b14147d0a": {
+  "text": "work",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "2803971da5e3": {
+  "text": "for years",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "280b9025b1ba": {
+  "text": "in that time",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "2818d635d147": {
+  "text": "tail",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "28263639c768": {
+  "text": "Real rain drops look like a tear.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "287b351253b5": {
+  "text": "stopped the machine from working",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "28975cd144ba": {
+  "text": "fill",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "28b77e8bce2f": {
+  "text": "has nothing to do with",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "28c32d4a1100": {
+  "text": "empire",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "28c8f678fd8b": {
+  "text": "rice",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "28edf2b50327": {
+  "text": "the other side",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "29361ddbb3f3": {
+  "text": "blue",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "295f7742ee74": {
+  "text": "have to go up",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "29613282d7d4": {
+  "text": "child",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "296977615c6c": {
+  "text": "stranger than you might think",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "2972da863e96": {
+  "text": "New air keeps coming in.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "2978e2a01f78": {
+  "text": "red",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "298c7f0fe4e3": {
+  "text": "If you put something in a new baby's hand, the baby holds on to it.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "29c4454b7a44": {
+  "text": "All of its brain cells are in its head.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "29cc5044d61d": {
+  "text": "surprise",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "29cd808724e1": {
+  "text": "like a blue river",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "29e0249ea57a": {
+  "text": "ant",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "2a1ed07e5646": {
+  "text": "dangerous",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "2a25822a2acb": {
+  "text": "fly",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "2a26702ca6f2": {
+  "text": "bug",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "2a2b2f0d72ec": {
+  "text": "It starts when something cold touches the top of your mouth.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "2a4a62ea7da6": {
+  "text": "fast",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "2a83a761ef08": {
+  "text": "tell",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "2a921ae925e0": {
+  "text": "of its own",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "2ab55314e383": {
+  "text": "huge",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "2ad6a5749683": {
+  "text": "You feel the pain before your hand moves.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "2aeb1d9071ae": {
+  "text": "loud",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "2afb4c9ff84b": {
+  "text": "goes back to the way it was",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "2b5782a0ff57": {
+  "text": "The pillar is full of rust.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "2b620ca75d4e": {
+  "text": "come out of eggs",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "2b6345f27633": {
+  "text": "learn",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "2b83d75b8c04": {
+  "text": "When a doctor hits your leg just under the knee, your leg kicks up.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "2b89a7ae0de8": {
+  "text": "mine",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "2baeb06321bf": {
+  "text": "where",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "2bb9d07d183f": {
+  "text": "They built it in 2004.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "2bf615a6049a": {
+  "text": "one of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "2bfcbb61b9b2": {
+  "text": "two times as much as",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "2c3047ca3d1a": {
+  "text": "your",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "2cc7902fd856": {
+  "text": "put oxygen into the air",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "2ccef6c1419d": {
+  "text": "The market stops when the train is gone.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "2cf5e949950d": {
+  "text": "wear",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "2d1946b5bb5a": {
+  "text": "much farther than",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "2d38d73298e7": {
+  "text": "off",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "2d3f9f476848": {
+  "text": "good at",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "2d4d5a3a91d8": {
+  "text": "feels like",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "2d6b8a2b6fe9": {
+  "text": "for",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "2d71c126eaa2": {
+  "text": "bright",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "2dab4d076fa7": {
+  "text": "The narwhal is a kind of whale.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "2dd9cf67cb5a": {
+  "text": "two of them",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "2ddab8cf7d4e": {
+  "text": "offered to send",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "2dddbbd38874": {
+  "text": "at night",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "2e0c8b9df623": {
+  "text": "took the dirt off",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "2e63f303e8d7": {
+  "text": "roof",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "2e765c5d9233": {
+  "text": "millions of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "2e93962b25d4": {
+  "text": "lime",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "2f4e24d69de7": {
+  "text": "on its way down",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "2f78e9541e34": {
+  "text": "the same as",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "2f93f1dde6f9": {
+  "text": "sky",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "2faa1e1e1c35": {
+  "text": "bring tears to your eyes",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "2fb9bc7de76d": {
+  "text": "in your hand",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "2fc26b1e34ca": {
+  "text": "mine",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "2fccd50f130d": {
+  "text": "This bacteria is made of many cells.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "2fdb3066ee0f": {
+  "text": "The ball makes the building move more.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "2fdc951bedfe": {
+  "text": "name",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "300b27c7b90f": {
+  "text": "country",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "302fb60d1364": {
+  "text": "slow",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "306fd6b91ef9": {
+  "text": "front",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3071265585bc": {
+  "text": "want",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "307bfb3adfed": {
+  "text": "got tired of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "30c363a85b89": {
+  "text": "goes away",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "30d543304757": {
+  "text": "The squid lives with bacteria that make light.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "30e83983d78d": {
+  "text": "slowly",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "30e93b07a390": {
+  "text": "one kind of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "30ff565af1fa": {
+  "text": "oxygen",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "3140704fd3c6": {
+  "text": "far away",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "317bb1f8bd12": {
+  "text": "A train comes 8 times a day.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "317bd8bc8ef6": {
+  "text": "far away",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "31c17f8f248f": {
+  "text": "pushes back on",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "31d9746a9dad": {
+  "text": "deep into the mud",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "325b8fc69295": {
+  "text": "weigh",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "325d01f9e3f2": {
+  "text": "not easy to kill",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "328c30e136a4": {
+  "text": "moth",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3292e1b8b9b1": {
+  "text": "a mouth like a duck",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "32c6c5e06ba2": {
+  "text": "food",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "32f94f7d004c": {
+  "text": "bright light",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "33071a5ebafe": {
+  "text": "Most of the water in its body becomes ice.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "33339c36153a": {
+  "text": "reflex",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "33513812b4c1": {
+  "text": "the most dangerous",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "335da92c633b": {
+  "text": "tongue",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "33628aae0ddc": {
+  "text": "hot",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "33788fa3b301": {
+  "text": "without killing",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "33794ca9c8e5": {
+  "text": "storm",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "33b3264ecc45": {
+  "text": "bring tears to your eyes",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "33d2fc3e2e5e": {
+  "text": "wall",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "33e321cfff7e": {
+  "text": "all the way down",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "33f06cedb47b": {
+  "text": "as big as",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "33f1661c48d4": {
+  "text": "People sell food far from the line.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "34183184df98": {
+  "text": "The Titan Arum is open for about two days.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "341ca38cd0b5": {
+  "text": "A rain drop can go faster than 300 kilometers an hour.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "344d2e4ac09b": {
+  "text": "a little at a time",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "34626bee93bc": {
+  "text": "It lasted 72 seconds.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "34e290f82d85": {
+  "text": "close",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "34e3b5793e13": {
+  "text": "point",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "35249fb86d90": {
+  "text": "school",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "35313253c392": {
+  "text": "heat",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "354fc671f989": {
+  "text": "inside",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "356900441c3d": {
+  "text": "go on for",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "358492cd952b": {
+  "text": "fruit",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "35a596f67f10": {
+  "text": "The signal from the knee goes to your brain first.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "35aed38f5ab3": {
+  "text": "no",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3615b212f215": {
+  "text": "come down on",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "362f2dcd89f1": {
+  "text": "keep the kelp forests alive",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "36313620be8d": {
+  "text": "front teeth",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "36328f456688": {
+  "text": "head",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "36374eaf5b93": {
+  "text": "share",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "365a8ddb75ef": {
+  "text": "goes away",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "36690c2c22ec": {
+  "text": "for a few seconds",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "36ac19e1947e": {
+  "text": "joins them all",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "36bddcbc8a35": {
+  "text": "hour",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "36db2d24ad28": {
+  "text": "less",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "36df588fc7df": {
+  "text": "wooden",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "370ef1b6d321": {
+  "text": "pay it back",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "3720583f3524": {
+  "text": "if there were no air",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "373328705d9f": {
+  "text": "president",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "376a3a33e9ca": {
+  "text": "turns these parts on",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "377b29a2d6d8": {
+  "text": "up to 3 meters long",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "378ccfb33f73": {
+  "text": "Rain drops fall from clouds.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "3790df991680": {
+  "text": "actually",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "37c2efcf8d6a": {
+  "text": "frog",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "38084617d2c6": {
+  "text": "for sure",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "380da24a9e08": {
+  "text": "much farther than",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "3830db6ad2f4": {
+  "text": "People also call the tardigrade the water bear.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "38422baa092a": {
+  "text": "many of them",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "3861a49ebd58": {
+  "text": "button",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "38a68e1c8747": {
+  "text": "little by little",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "38a9dcb3279c": {
+  "text": "turns into ice",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "38d057c2c8bc": {
+  "text": "goes up fast",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "390a7db0b2c8": {
+  "text": "rest",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "39581e39632a": {
+  "text": "net",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "3981dda8664e": {
+  "text": "got up",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "3991d6d2bc74": {
+  "text": "telescope",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "39a30ccd8474": {
+  "text": "one more surprise",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "39a932771816": {
+  "text": "goes back to the way it was",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "39bda9d0559f": {
+  "text": "give off light",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "39bdfdd4a48e": {
+  "text": "hard",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "39c427f1c58a": {
+  "text": "The full name is a world record for the longest place name.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "3a02ae1720bf": {
+  "text": "runs the other way",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "3a145643c8d5": {
+  "text": "river",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3a222a3975fc": {
+  "text": "than",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3a3fad84d61f": {
+  "text": "all over them",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "3a5bb1671952": {
+  "text": "old skin",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "3a780d650585": {
+  "text": "for longer",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "3abede837b2a": {
+  "text": "living thing",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "3b2dc0c0fca5": {
+  "text": "pick",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3b735f6b4501": {
+  "text": "come out of eggs",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "3b7710dd8977": {
+  "text": "brown",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "3ba3ad9b58af": {
+  "text": "not in , but in",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "3bc6a30acf8d": {
+  "text": "poop",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "3bd7d36949b5": {
+  "text": "on the side of a mountain",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "3be64132d616": {
+  "text": "speak",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "3bedc9d33ecc": {
+  "text": "rocks like these",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "3c176be9fdf8": {
+  "text": "through",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3c33eb82a7a3": {
+  "text": "reach",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3c4585f681ae": {
+  "text": "find",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3c52252e1c62": {
+  "text": "minute",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3c717a02b624": {
+  "text": "next",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3c820b50151e": {
+  "text": "cut",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3cbb2b9ec602": {
+  "text": "open",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3cbe64dbae85": {
+  "text": "that is when",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "3cc2d2255496": {
+  "text": "seed",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "3cd09be203d2": {
+  "text": "the other way up",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "3cd686484da3": {
+  "text": "bear",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "3d04e3b7d03e": {
+  "text": "not even know",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "3d33c8bd72ad": {
+  "text": "shark",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3d3a38f87118": {
+  "text": "takes away",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "3d6aa2e1f9ce": {
+  "text": "whirl",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "3d6f74002c34": {
+  "text": "hold",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "3d78a5119e4e": {
+  "text": "come up",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "3d904a8a5a04": {
+  "text": "so big that",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "3da83da14a15": {
+  "text": "deep",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3e257d07f00b": {
+  "text": "Many babies also cry.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "3e3807629aca": {
+  "text": "copy",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3e398b6e4b6e": {
+  "text": "tiny",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3e7ce1ea1d01": {
+  "text": "The car really goes up the hill.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "3e8eaa0c0603": {
+  "text": "looked just like",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "3ebe8353a330": {
+  "text": "Its skin has the same kind of poison as some frogs.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "3ef4b4924cf4": {
+  "text": "dust",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3ef8c080ccd5": {
+  "text": "every hour",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "3f0964fcff9a": {
+  "text": "hurt",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "3f4a271df856": {
+  "text": "become",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "3f576e4bbf11": {
+  "text": "driver",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "3f7e1e5200e9": {
+  "text": "All the trees in Pando are one living thing.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "3f925cc91691": {
+  "text": "egg",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3fa2807a09f2": {
+  "text": "The platypus is not strange at all.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "3fd659685ab9": {
+  "text": "skin",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "3fec625ba5a9": {
+  "text": "tell",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "405514dc6212": {
+  "text": "makes it turn",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "40b1cb4ff704": {
+  "text": "all the way around",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "40bed2ed938a": {
+  "text": "green",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "40c2b3582162": {
+  "text": "measure",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "410a88bd92f8": {
+  "text": "try",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "412a7dd907dc": {
+  "text": "color",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "4139ca280fa2": {
+  "text": "hold on to",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "416cbf9123de": {
+  "text": "human",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "416e13a0dec2": {
+  "text": "loves to eat",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "4180c7282bd7": {
+  "text": "stood outside in the rain",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "4194c16d7fbb": {
+  "text": "all the way across",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "41b0ac499b4e": {
+  "text": "much less than a second",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "41ec0c3a7b34": {
+  "text": "very few",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "424138470b5b": {
+  "text": "Your brain uses about 20 percent of your body's energy.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "425fbc1dd269": {
+  "text": "sound",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "427111aaa38d": {
+  "text": "moth",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "42813a358024": {
+  "text": "in just a few seconds",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "42a4dcf0e805": {
+  "text": "these",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "42fd40e21662": {
+  "text": "helps a forest grow",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "43224d7e5f94": {
+  "text": "sea",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "43273c5e4e3a": {
+  "text": "because of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "433ad10f4965": {
+  "text": "until",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "4387d6ff6964": {
+  "text": "The Great Pyramid is about 4,500 years old.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "438d8b7bd37f": {
+  "text": "Oxford University is older than the Aztec Empire.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "4470d25a5cdc": {
+  "text": "all the time",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "44849e3c5b16": {
+  "text": "come down on",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "448d316540d8": {
+  "text": "touch",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "44a71656d68d": {
+  "text": "first",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "44b147bb3283": {
+  "text": "Sea otters love to eat sea urchins.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "44c60810cb5d": {
+  "text": "kept water out",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "44cdfac1b3d4": {
+  "text": "Drivers stop on the road and let the car go.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "44ea051c4d15": {
+  "text": "here is another one",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "4530f87ef362": {
+  "text": "live",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "4538dbfe6d00": {
+  "text": "heart",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "4561a7f675d6": {
+  "text": "pond",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "458950973e72": {
+  "text": "does not stop there",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "45a7f7b0f493": {
+  "text": "look like",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "45ca5c1d087c": {
+  "text": "eye",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "45f3b562a35f": {
+  "text": "actually",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "46110ce8dc08": {
+  "text": "first",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "461fc9f15fb9": {
+  "text": "make out of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "4647a647f1ea": {
+  "text": "shine",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "46798e9084b7": {
+  "text": "top",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "468125e79b29": {
+  "text": "every hour",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "46946dac15d1": {
+  "text": "breaks into",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "46ab0670bb52": {
+  "text": "yet",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "46d63884d2f7": {
+  "text": "sick",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "46dc9caed8f5": {
+  "text": "It takes many years for the liver to grow back.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "4749b86d1a28": {
+  "text": "flamingo",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "476d77cbeabc": {
+  "text": "squid",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "4775c1141e73": {
+  "text": "cut and shaped",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "477845e5e2cb": {
+  "text": "on both sides",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "477e67370f46": {
+  "text": "write",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "47963ebfce70": {
+  "text": "nothing",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "47fe89d343b0": {
+  "text": "mud",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "480ea9714f03": {
+  "text": "those",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "4822e1fc7782": {
+  "text": "train",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "482e034aff0c": {
+  "text": "Eating ice cream too fast can give you a pain in your head.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "489d2b11a30d": {
+  "text": "jellyfish",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "48bc7d3c38cf": {
+  "text": "The cave in Vietnam makes its own clouds.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "4942f8445c5b": {
+  "text": "wood",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "49476c2bcc44": {
+  "text": "vine",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "4980011b736d": {
+  "text": "Krung Thep is the full name of Bangkok.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "498ea4afe860": {
+  "text": "The gas starts to burn when it meets the oxygen in the air.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "49cda09a40d8": {
+  "text": "mistake",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "4a0a95f9f671": {
+  "text": "The lake was empty for 100 years.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "4a390f6f6372": {
+  "text": "the same kind of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "4a5054fcfa25": {
+  "text": "keep still",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "4a57a236678a": {
+  "text": "The water has been under the ice for about 2 years.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "4a5d49610015": {
+  "text": "more than",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "4a60fd7ee9ae": {
+  "text": "still alive",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "4ac0f34cfce6": {
+  "text": "live on the island",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "4b126fff9d13": {
+  "text": "turns red",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "4b22f68ffd01": {
+  "text": "mix",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "4b354084cee5": {
+  "text": "arm",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "4b38d9b4df8b": {
+  "text": "brings in",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "4b42cfb0e366": {
+  "text": "instead",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "4b57e634999c": {
+  "text": "west",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "4b600ac2d652": {
+  "text": "real",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "4b689b9aca1a": {
+  "text": "human",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "4ba1b88e5692": {
+  "text": "mouse",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "4bd136d08f3f": {
+  "text": "Europa has less water than all the oceans on Earth.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "4be25e248160": {
+  "text": "again",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "4bfb55654b0f": {
+  "text": "right on",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "4c683df3f377": {
+  "text": "that is when",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "4c70f60af0ee": {
+  "text": "up to",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "4ccecdd3dc21": {
+  "text": "about 7 meters high",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "4cf08e6a409e": {
+  "text": "tired",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "4d4418a2acaf": {
+  "text": "take out",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "4d4f7d6092d1": {
+  "text": "around",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "4da052df33de": {
+  "text": "pair",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "4dd414e6281c": {
+  "text": "road",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "4e25b36e12aa": {
+  "text": "burn",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "4e35a7542453": {
+  "text": "surprise",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "4e7a97644ab3": {
+  "text": "The bird gets its poison from its food.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "4e858b85e1e5": {
+  "text": "starts to burn",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "4e9653f8a4b4": {
+  "text": "leaf",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "4edb0e2b20d8": {
+  "text": "leg",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "4efaa0f2b7cf": {
+  "text": "hotter than",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "4f2077306e24": {
+  "text": "still uses today",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "4f7e1a02e24e": {
+  "text": "kept water out",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "4f8ef980b14d": {
+  "text": "volcano",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "4f98fc125237": {
+  "text": "root",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "4fa6953e501c": {
+  "text": "shadow",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "4fb44a87f862": {
+  "text": "The train goes very far from the food.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "4fc795966388": {
+  "text": "one in four",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "4fd0c80c1c3c": {
+  "text": "at any time",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "4ff2783bb8cd": {
+  "text": "too",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "501a4afbe049": {
+  "text": "mammoth",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "5056263c0323": {
+  "text": "place",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "507067f055d5": {
+  "text": "The bird makes the poison in its own body.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "5085de2e8a66": {
+  "text": "gas",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "50b012a2015b": {
+  "text": "Europa is one of Jupiter's moons.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "50d5a7c6f206": {
+  "text": "The water turned in a big, fast circle.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "51225be7110c": {
+  "text": "The Great Red Spot is bigger than all of Earth.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "512bffed6bd0": {
+  "text": "coming out of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "514db36ee385": {
+  "text": "on the sides",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "515a2a864c8a": {
+  "text": "farm",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "51992a6e559e": {
+  "text": "of its own",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "51a25c144f69": {
+  "text": "give off light",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "51d9eb23b495": {
+  "text": "iron",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "51e9c17cc50a": {
+  "text": "out of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "523ac0b507e4": {
+  "text": "hole",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "525e96367b99": {
+  "text": "animal",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "52840558610e": {
+  "text": "ear",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "529dc0cc9588": {
+  "text": "with your own eyes",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "52ab1437698c": {
+  "text": "feel",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "52c26d47cd3f": {
+  "text": "wet",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "52d4b39e6c94": {
+  "text": "so strong that",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "52eeac9fc5c7": {
+  "text": "for a very long time",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "5371be1e17fc": {
+  "text": "otter",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "53808993b3a5": {
+  "text": "lose",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "538b07580820": {
+  "text": "nerve",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "538b3db151cf": {
+  "text": "It moves blood through your body.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "53c24dca0bd0": {
+  "text": "pain",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "54280dec5fdf": {
+  "text": "also",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "54461877a0ca": {
+  "text": "takes away",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "54657ae6612b": {
+  "text": "in parts of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "548cdf500ca5": {
+  "text": "alive",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "54bcaf5ce20a": {
+  "text": "comes right back",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "55269738972e": {
+  "text": "goes into",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "55454847761c": {
+  "text": "tiny",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "555006934c40": {
+  "text": "looked like a tail",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "5559c695fc5d": {
+  "text": "has been under the ice",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "5576a9278590": {
+  "text": "deep down",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "558e94d76916": {
+  "text": "make your mouth feel cold",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "55db8e298f0d": {
+  "text": "use",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "55ffe2b974e4": {
+  "text": "touch",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "560a0467e3d4": {
+  "text": "beat",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "561b58fad4a9": {
+  "text": "so small that",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "56434be002cf": {
+  "text": "still stand today",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "565db9940780": {
+  "text": "crack",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "56bb540e555c": {
+  "text": "across",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "56c33b95977c": {
+  "text": "burns with blue fire",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "56c67409ea2f": {
+  "text": "make out of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "56fe84ff9020": {
+  "text": "its",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "5704bd88fbad": {
+  "text": "cave",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "578dc5f5b305": {
+  "text": "The small leaves follow the light.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "57b063e7be41": {
+  "text": "tornado",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "57c4b2db4dc0": {
+  "text": "measure",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "57e85fa8df7b": {
+  "text": "cut and shaped",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "57ed95f1eecd": {
+  "text": "looked like a tail",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "58161f4a780e": {
+  "text": "how",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "58713d9137aa": {
+  "text": "this",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "588a10aad346": {
+  "text": "country",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "589ff7a35882": {
+  "text": "the one farthest west",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "58b6619a9ca2": {
+  "text": "They never cook the duck.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "58c033562299": {
+  "text": "if",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "58c19e2b5ac3": {
+  "text": "elephant",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "58d1313b8c78": {
+  "text": "really",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "58fad8d91015": {
+  "text": "runs the other way",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "5900a59fdc00": {
+  "text": "King Rama V made the new flag.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "5906643743fc": {
+  "text": "got tired of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "5910152c6ae2": {
+  "text": "bubble",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "593fbb741bad": {
+  "text": "took it out",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "59834a8f924e": {
+  "text": "coming out of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "59c0e8b61f79": {
+  "text": "stopped the machine from working",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "59c5b5cf6a2c": {
+  "text": "energy",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "59cb42e517de": {
+  "text": "narwhal",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "59cb620a04e0": {
+  "text": "new",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "59e6aa839dc1": {
+  "text": "name",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "59e8bf1d5478": {
+  "text": "blow",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5a33be0be5c0": {
+  "text": "looks like blood",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "5a6fd12a2d64": {
+  "text": "weigh",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "5a86a7d4e345": {
+  "text": "map",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5aa0cee6873a": {
+  "text": "acid",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "5aee4cd0dcfe": {
+  "text": "People made it about 160 years ago.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "5afae559df22": {
+  "text": "The Amazon goes through deep forest.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "5b0d79fe87df": {
+  "text": "fire whirl",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "5b185bb74189": {
+  "text": "when",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "5b4430b53738": {
+  "text": "its own",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "5b5dab35b6d2": {
+  "text": "kilometers an hour",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "5b80372fd5c6": {
+  "text": "planet",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5b8e6d955e37": {
+  "text": "not right for",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "5b96cf9fa45a": {
+  "text": "with your own eyes",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "5bcb1689e6b9": {
+  "text": "good",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5bd25b04a739": {
+  "text": "old skin",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "5c4822c33d0e": {
+  "text": "cold",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5ca38b4645bf": {
+  "text": "the most dangerous",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "5d01761a9e8c": {
+  "text": "spine",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "5d34ce3fb432": {
+  "text": "story",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "5d42edad3bc1": {
+  "text": "put oxygen into the air",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "5d4edc4b5cc4": {
+  "text": "at that time of year",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "5d64ed3a1e2a": {
+  "text": "much less than a second",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "5d6632bef7ba": {
+  "text": "not one",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "5d69a9b87e85": {
+  "text": "king",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5d8cb73ecc73": {
+  "text": "bright",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "5d8da77ccd25": {
+  "text": "wash",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "5db2a79883bb": {
+  "text": "Mint makes your mouth feel cold.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "5db8b0c231aa": {
+  "text": "few",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "5dbb463d663a": {
+  "text": "muscle",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "5dbf37be6c72": {
+  "text": "fall",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "5dc2cf55b0e1": {
+  "text": "wrote a letter to",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "5dcad66b826b": {
+  "text": "fire",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5dd4a9f2e171": {
+  "text": "with",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5dd8aa532b17": {
+  "text": "one of the biggest",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "5ddad9026757": {
+  "text": "trick",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5df4e661f923": {
+  "text": "liver",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5e1fc09a0071": {
+  "text": "comes right back",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "5e4439d267cf": {
+  "text": "inside",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5e4fb6fce12c": {
+  "text": "tight",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5e505231080e": {
+  "text": "The temple sits on ice.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "5e5a84c9adc2": {
+  "text": "brain",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5e6685a4dc16": {
+  "text": "dead",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5e7157c613e1": {
+  "text": "came back",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "5e7723242341": {
+  "text": "old",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5e96ede1c829": {
+  "text": "message",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "5ebe22792c70": {
+  "text": "idea",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "5ef43a666547": {
+  "text": "stand on one leg",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "5f576a96f163": {
+  "text": "now",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5f5c682c0c31": {
+  "text": "share the island",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "5f762823947d": {
+  "text": "not at all",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "5f85206d24da": {
+  "text": "live",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5f9f27f30909": {
+  "text": "right",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "5fa32daa51b2": {
+  "text": "since then",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "604ddc66cce7": {
+  "text": "give",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "6054e2835a86": {
+  "text": "tooth",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "6055e422b6cd": {
+  "text": "every part of it",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "605b47b72922": {
+  "text": "and yet",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "606aa8c13136": {
+  "text": "just",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "60a94afb7967": {
+  "text": "picture",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "60d8d5d84132": {
+  "text": "smells like",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "60e651de00e3": {
+  "text": "whirl",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "610018c9798e": {
+  "text": "draw",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "6138cca57426": {
+  "text": "north",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "614011ff329a": {
+  "text": "no one can see",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "61571cfb7b92": {
+  "text": "night",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "6172373f7ffc": {
+  "text": "team",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "6181c190c212": {
+  "text": "around it",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "6192ce4e700c": {
+  "text": "always",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "619c959e832a": {
+  "text": "moves away",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "61ad93b182be": {
+  "text": "cream",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "61b997b1d274": {
+  "text": "roast",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "6219c43c0df0": {
+  "text": "a mouth like a duck",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "62baea6b43e6": {
+  "text": "A tiny muscle in your ear protects your ears from loud sounds.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "62cd344ff747": {
+  "text": "wooden",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "62f0d980158c": {
+  "text": "Every part of the Manchineel has poison in it.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "62f2f62fb1f5": {
+  "text": "pushes back on",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "6300955f118b": {
+  "text": "No other animals eat Turritopsis.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "6301d240d9ce": {
+  "text": "Each stone fit the stones next to it perfectly.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "631a3d6c6b0a": {
+  "text": "pulled in",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "638533e6a84b": {
+  "text": "grow into",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "63e9aaa3275f": {
+  "text": "one of the coldest places",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "6405de95d6b8": {
+  "text": "his",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "64124dbfab79": {
+  "text": "Big fish keep very still.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "643b344aa823": {
+  "text": "talk to each other",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "643c233eec8d": {
+  "text": "cook",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "6465e31cdbd3": {
+  "text": "In English letters, the full name is 168 letters long.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "6492eeec4b35": {
+  "text": "all in one building",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "6499299273f3": {
+  "text": "smell",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "64ae460bf945": {
+  "text": "show",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "64d14c17b171": {
+  "text": "line",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "650ec25d2552": {
+  "text": "rot",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "6512876670f4": {
+  "text": "look like that",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "6518361cdce3": {
+  "text": "arms and legs",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "653f43df8426": {
+  "text": "apple",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "6556eaa2bd9a": {
+  "text": "on the other side of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "655f1e0ef6e9": {
+  "text": "by mistake",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "6597f12d74d0": {
+  "text": "The temple is in Japan.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "65c30624b07a": {
+  "text": "bacteria",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "65da9c0592c6": {
+  "text": "just",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "65e81b1d9817": {
+  "text": "really",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "661cbef2ffe2": {
+  "text": "People first saw it last year.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "665b76a2a0ad": {
+  "text": "dead",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "66a8c317b0e2": {
+  "text": "person",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "66b3e7434928": {
+  "text": "live through",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "66bddcb7322b": {
+  "text": "week",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "66e2c661fd8d": {
+  "text": "less loud",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "66f1f7108fa4": {
+  "text": "beaver",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "671b79cffa81": {
+  "text": "kelp",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "67260e7f5bcb": {
+  "text": "huge",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "672eb542eef7": {
+  "text": "cross",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "676a9499ba9d": {
+  "text": "send",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "676d816f05d2": {
+  "text": "sick",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "677258d07a04": {
+  "text": "up to 20 tons",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "6776659183a9": {
+  "text": "There is a second, smaller volcano inside it.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "678675c85418": {
+  "text": "trick",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "67a78a85aa46": {
+  "text": "People call it the Venezuela Storm.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "67da0c730be9": {
+  "text": "for a while",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "67e587404b11": {
+  "text": "now",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "67edf466608a": {
+  "text": "pair",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "67edf83f37b1": {
+  "text": "keep very still",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "683eb19e0f24": {
+  "text": "radio",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "686919956308": {
+  "text": "very few",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "68a79d0cecf6": {
+  "text": "end",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "68ca8b86d049": {
+  "text": "high up into the air",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "68d61e4c6e75": {
+  "text": "around it",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "68e21f9dc5a1": {
+  "text": "wheel",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "690ed0eee8a3": {
+  "text": "turn back into",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "6929823180a8": {
+  "text": "right back",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "699eea96cd09": {
+  "text": "gets into",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "69d0ef558620": {
+  "text": "tooth",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "69d894c72797": {
+  "text": "Many birds have a voice that can do so much.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "69e55afd1b32": {
+  "text": "cell",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "6a2bbd1827d0": {
+  "text": "taste buds",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "6a32ad7659fc": {
+  "text": "to get out",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "6a469e8e00ab": {
+  "text": "easy",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "6a6e435abf77": {
+  "text": "skeleton",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "6a76bae28880": {
+  "text": "lock",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "6aa1f79dd6de": {
+  "text": "two and a half times",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "6ab2e788e1e0": {
+  "text": "poop",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "6b25ee11bfb6": {
+  "text": "gets it from",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "6c02538177c4": {
+  "text": "living thing",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "6c02acc3032a": {
+  "text": "dust",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "6c30e82722a9": {
+  "text": "still stand today",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "6c37ae5c0cdd": {
+  "text": "plays the same trick",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "6cb6c1717579": {
+  "text": "dirt",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "6ccb0d525833": {
+  "text": "rust",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "6ce3d04df728": {
+  "text": "arm",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "6d31d268130d": {
+  "text": "stranger than you think",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "6d40e57725c6": {
+  "text": "who",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "6d49ce2feb81": {
+  "text": "what",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "6d713ca7d3ba": {
+  "text": "in its place",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "6d741aadf769": {
+  "text": "salt",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "6d87dc3d51b6": {
+  "text": "arms and legs",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "6dcc66c5628a": {
+  "text": "billion",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "6dcf9d73e0b5": {
+  "text": "on the other side of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "6dcfb3c38b5d": {
+  "text": "down to",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "6dd10378de09": {
+  "text": "full of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "6dd15c00c4e3": {
+  "text": "long",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "6e0a13299cb5": {
+  "text": "hamburger",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "6e4b6ea9edb6": {
+  "text": "lime",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "6e8676e8b9a0": {
+  "text": "make",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "6ede4c23c187": {
+  "text": "all that time",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "6f7deae4ad89": {
+  "text": "There are many roads around the Amazon.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "6f971e7d03d2": {
+  "text": "post",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "6fbda8fe0b81": {
+  "text": "down",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "6fffbf4e3070": {
+  "text": "has nothing to do with",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "7015e3ea17bb": {
+  "text": "look like apples",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "701db1e47060": {
+  "text": "air",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "7033c2a2e453": {
+  "text": "nothing",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "706fe88adc54": {
+  "text": "by",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "70961bcc7903": {
+  "text": "clear",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "70aefe577f80": {
+  "text": "pillar",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "70b5ca6a2d2f": {
+  "text": "since",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "70bfa8e8cc83": {
+  "text": "on their own",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "70d11bec58d2": {
+  "text": "will",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "70d2264d73b6": {
+  "text": "long before that",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "70ed74cc83b2": {
+  "text": "Most bacteria are so small that you cannot see them.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "70ed78229636": {
+  "text": "in the middle of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "70f9c90b9c3b": {
+  "text": "glass",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "710d583ddaf1": {
+  "text": "its own",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "712620a5efb7": {
+  "text": "picked up",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "713e0e6e1983": {
+  "text": "under the ground",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "713e864ed64d": {
+  "text": "People on New Guinea speak more than 850 different languages.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "715972868ff8": {
+  "text": "then",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "7201b3b9b975": {
+  "text": "the top of your mouth",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "7221ee59fba2": {
+  "text": "Beavers build dams of wood across rivers.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "723d3598c4e9": {
+  "text": "see",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "7261c2855e9d": {
+  "text": "Pando is a forest of about 40,000 trees.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "7267f2147947": {
+  "text": "muscle",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "72b690cb5adf": {
+  "text": "pull trees out of the ground",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "72bde78d5916": {
+  "text": "Olympus Mons is not as high as Mount Everest.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "72c3f134a8ef": {
+  "text": "all year",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "72d6035a9416": {
+  "text": "pink",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "72f7c168f87b": {
+  "text": "tight",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "72f9b4a69881": {
+  "text": "shine",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "733922416632": {
+  "text": "all of them",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "736689bb4b9d": {
+  "text": "pulls its arms back in",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "737f4b8086ba": {
+  "text": "gas",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "73871e37cc70": {
+  "text": "love to eat",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "73c4b984afc7": {
+  "text": "Your body makes new taste bud cells every 10 to 14 days.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "742a95b5bd34": {
+  "text": "onion",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "749cf529336c": {
+  "text": "An octopus has three hearts.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "74a83ebe0d07": {
+  "text": "doctor",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "74b73723ab77": {
+  "text": "pretty",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "74ccaa43d29d": {
+  "text": "go through",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "74ed5633ad10": {
+  "text": "something hot",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "753560495a95": {
+  "text": "grass",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "7550e5c7c3ea": {
+  "text": "swim",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "75513da24267": {
+  "text": "use",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "7578347ec30b": {
+  "text": "draw",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "757ccd9ea2e0": {
+  "text": "these",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "758a98b27b19": {
+  "text": "as high as",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "7596f82a157b": {
+  "text": "iron",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "75a541d03333": {
+  "text": "elephant",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "75b06b1ec83f": {
+  "text": "wrote a letter to",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "75c891e80d8d": {
+  "text": "wait",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "75db52f02314": {
+  "text": "People call this language Spanish.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "76091a2f84c3": {
+  "text": "much longer than",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "762bafcb8fc5": {
+  "text": "too slowly for you to see",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "762d7e1eb41e": {
+  "text": "under UV light",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "76301fc718e5": {
+  "text": "pond",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "7636e894cc4c": {
+  "text": "scientist",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "76bcf0ab26bf": {
+  "text": "even",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "76c97b5ac979": {
+  "text": "hour",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "76cfaf8a6ec6": {
+  "text": "did the job",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "76e7f64737b0": {
+  "text": "any colder",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "770206d51a9e": {
+  "text": "At night, a little water turns into ice.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "770ad5df2d15": {
+  "text": "one way , the other way",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "77402e653fa7": {
+  "text": "concrete",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "7743498c34f2": {
+  "text": "from",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "778b8f20b4c6": {
+  "text": "winter",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "779b58805afb": {
+  "text": "Your heart slows down when you put your face in cold water.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "77bdc6a46ff2": {
+  "text": "wide",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "77f07bed15ee": {
+  "text": "no one can see",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "77f1f5ffdcda": {
+  "text": "all over them",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "78012a13a0ce": {
+  "text": "three",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "7804f46aa5af": {
+  "text": "say",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "782ba3e1b6c2": {
+  "text": "from space",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "7843611c51f3": {
+  "text": "go after",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "785272bc5201": {
+  "text": "pole",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "785f921be4cd": {
+  "text": "go on for",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "786459e2568d": {
+  "text": "out of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "786824857abd": {
+  "text": "we",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "788dc034e733": {
+  "text": "build",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "7895646c852d": {
+  "text": "make your mouth feel cold",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "78af4e7bbf58": {
+  "text": "blue",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "78ebb9e23050": {
+  "text": "off the coast of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "78fed589f68f": {
+  "text": "The outside of a tooth is the hardest part of the human body.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "7929e22c2e72": {
+  "text": "look",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "79a81eb2be11": {
+  "text": "everything",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "79ae8e4f68cf": {
+  "text": "look like apples",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "79c3ea09afc5": {
+  "text": "Small rain drops are round, like little balls.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "79ca0e76f11f": {
+  "text": "ground",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "79e2bd96d689": {
+  "text": "Very small living things build these rocks.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "79fa8e86c985": {
+  "text": "pot",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "7a41d9d11081": {
+  "text": "all",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "7a55530fd706": {
+  "text": "brain",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "7a69f8e39ffc": {
+  "text": "need",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "7a79dca56fe4": {
+  "text": "all around",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "7ad205f46a03": {
+  "text": "lake",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "7ade417b8ef6": {
+  "text": "some of its islands",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "7af8e45264ae": {
+  "text": "The pain really comes from your brain getting cold.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "7b05e01c5657": {
+  "text": "in one life",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "7b0e6e82be46": {
+  "text": "full",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "7b1d6bbd3173": {
+  "text": "Venice stands on millions of stone posts.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "7b3d88bb6c37": {
+  "text": "or so",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "7b988b2cc511": {
+  "text": "from space",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "7bcb9e55e442": {
+  "text": "In one life, it beats about 3 million times.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "7bfdbe20dafa": {
+  "text": "stranger than you might think",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "7c098136f067": {
+  "text": "when it rains",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "7c2f8c0fc87b": {
+  "text": "years old",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "7c39f5164fe6": {
+  "text": "very little air",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "7c65c1a88af0": {
+  "text": "flag",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "7c97008a8659": {
+  "text": "The small fish eat old skin.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "7cb28299de12": {
+  "text": "dam",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "7cc4ab94b57b": {
+  "text": "body",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "7cc65b29cd89": {
+  "text": "people",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "7ce2a206465b": {
+  "text": "picked up",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "7cfa3dd90970": {
+  "text": "meat",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "7d304664e8bd": {
+  "text": "Babies cannot hold on to anything.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "7d35c3036734": {
+  "text": "know",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "7d3989520065": {
+  "text": "bright pink",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "7d7f0c8e7d30": {
+  "text": "sound",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "7da2c2e19af7": {
+  "text": "stays wet",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "7db3363b52e7": {
+  "text": "breaks into",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "7db58de5fc9a": {
+  "text": "run",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "7ddaacc8fb0e": {
+  "text": "fish",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "7df62d5d3c11": {
+  "text": "wash it away",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "7e68af629d3d": {
+  "text": "Venus turns very fast.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "7ec95ed28b39": {
+  "text": "than",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "7ece28806729": {
+  "text": "times a day",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "7f65abf8fdc9": {
+  "text": "A fire whirl can get hotter than 1,000 degrees.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "7fbdbc1ed036": {
+  "text": "for years",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "7fc33d9aa276": {
+  "text": "You need a camera to see them move.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "7fd3936c32ad": {
+  "text": "stone",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "804fa43ef526": {
+  "text": "The big fish eat the small fish in their mouths.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "806042ee164c": {
+  "text": "until",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "80772a4b0cb8": {
+  "text": "It is slowly getting bigger.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "809285cdb876": {
+  "text": "high up",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "81686831a612": {
+  "text": "Your bones are living things.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "816c29bb17f7": {
+  "text": "last",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "81c7cd49631a": {
+  "text": "coast",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "81e1d7e566a2": {
+  "text": "if there were no air",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "82010218aff3": {
+  "text": "come",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "8217fd3d1f3d": {
+  "text": "strong",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "8229e2e1831e": {
+  "text": "important",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "822fb250bcb9": {
+  "text": "problem",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "826723d8bb51": {
+  "text": "rice",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "827a62b53ca2": {
+  "text": "one of the very few",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "829e71263296": {
+  "text": "away",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "82a0647d499d": {
+  "text": "sure",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "82b3a7703030": {
+  "text": "warm",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "82be19e0dd59": {
+  "text": "watch",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "82c9dedebf3c": {
+  "text": "octopus",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "82fb1dd3a853": {
+  "text": "size",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "8304bfbe7df4": {
+  "text": "train",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "83375ff7479d": {
+  "text": "goes on",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "8352d1a05d30": {
+  "text": "has been under the ice",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "83677d9cfb54": {
+  "text": "loud",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "838e793b5d06": {
+  "text": "throw",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "83ade4d93008": {
+  "text": "Blood rain has blood in it.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "83e3463daf1a": {
+  "text": "looking for oil",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "83ee017f97e6": {
+  "text": "on both sides",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "83fb31f28879": {
+  "text": "at any time",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "84062063caa1": {
+  "text": "only about",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "8409a9049bb6": {
+  "text": "The people of Meghalaya grow some of their bridges.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "8433c307eece": {
+  "text": "horn",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "84418a423105": {
+  "text": "strange",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "84427ffc83e2": {
+  "text": "come down with the rain",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "844ed345caeb": {
+  "text": "cream",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "845db631a0c9": {
+  "text": "white",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "84924f969745": {
+  "text": "desert",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "84b1ecf6f5a5": {
+  "text": "pulled in",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "8504a81daca4": {
+  "text": "large",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "852662d1989d": {
+  "text": "just a trick",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "857af45ee648": {
+  "text": "taste",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "85972f835fbd": {
+  "text": "take care of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "859c90eb3dc1": {
+  "text": "their",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "85a7cef7e030": {
+  "text": "large",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "85be54805b27": {
+  "text": "die",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "85d29327c9d2": {
+  "text": "stops to rest",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "85e70ba82332": {
+  "text": "how",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "860c99b744f9": {
+  "text": "take",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "861c25e6dd1d": {
+  "text": "termite",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "861d9137c6f8": {
+  "text": "at the top",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "864f8bcdb8cb": {
+  "text": "house",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "867852035e39": {
+  "text": "very",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "86790c8e9f19": {
+  "text": "no one works there",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "86a62afc7fa6": {
+  "text": "The signal came from space.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "86c218a04b1b": {
+  "text": "The powder in Egypt was not rough.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "86f12cb4357e": {
+  "text": "out",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "871148df6595": {
+  "text": "turned pink",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "871500312649": {
+  "text": "split",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "8767ad06ab65": {
+  "text": "The temple is only for one kind of people.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "87763ec40c86": {
+  "text": "hang",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "87779e5a21fa": {
+  "text": "some parts of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "8784b2ae1efa": {
+  "text": "around",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "87a595e33d70": {
+  "text": "stranger than you think",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "87acdb8873a2": {
+  "text": "throw",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "87b01565ae76": {
+  "text": "alien",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "87decbc06997": {
+  "text": "so small that",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "88475aa9c024": {
+  "text": "squid",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "8849ede640e1": {
+  "text": "no one knows",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "884de5a149f7": {
+  "text": "blow bubbles",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "884df241bcd8": {
+  "text": "Olympus Mons is a volcano on Mars.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "88647742ea13": {
+  "text": "wide",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "886ce430891f": {
+  "text": "million",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "886eb7ac3a43": {
+  "text": "Some places at the north pole of the Moon are always in shadow.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "8878be56b3c6": {
+  "text": "Thailand does not use this flag today.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "888700407011": {
+  "text": "for sure",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "888f95bcef2b": {
+  "text": "job",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "88aea6870c97": {
+  "text": "already",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "8913a14ec6b8": {
+  "text": "every part of it",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "891f3edb28d0": {
+  "text": "bacteria",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "89770a1e4e3c": {
+  "text": "old",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "897978613d8e": {
+  "text": "dam",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "89ab37825dc9": {
+  "text": "hurt",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "89ac07d6768a": {
+  "text": "like this",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "89e31e456bd8": {
+  "text": "The pain can go on for many hours.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "89ebf1a15d05": {
+  "text": "nose",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "89fd6de4aa7f": {
+  "text": "billion years ago",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "8a101ba37edf": {
+  "text": "energy",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "8a1dd69ddf62": {
+  "text": "one of these flags",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "8a5c0753e5db": {
+  "text": "goes by",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "8a5d2178db6e": {
+  "text": "billion",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "8a9e5542152b": {
+  "text": "times bigger than",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "8af40b810f8d": {
+  "text": "coast",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "8afadf62ca86": {
+  "text": "pay",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "8b0042d47033": {
+  "text": "have",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "8b53a1334a1e": {
+  "text": "queen",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "8b5e30c9848e": {
+  "text": "island",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "8b9756f6e761": {
+  "text": "People take a boat to get to the other side.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "8ba81fa60bf9": {
+  "text": "bigger than all of Earth",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "8bc351770d4e": {
+  "text": "plant",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "8be074c34f1c": {
+  "text": "break",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "8c3ab94b3963": {
+  "text": "help",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "8c50b179d360": {
+  "text": "the same kind of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "8cd70bf3f513": {
+  "text": "during",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "8cdc7eb2210b": {
+  "text": "the same idea",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "8d08e3531164": {
+  "text": "own",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "8d8569de8f7b": {
+  "text": "wind",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "8d894313ee90": {
+  "text": "in one life",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "8dac08021473": {
+  "text": "The island is about 360 kilometers from Tokyo.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "8dbbe7412d5d": {
+  "text": "next to it",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "8e10d09acdda": {
+  "text": "round at the bottom",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "8e2167b76bd4": {
+  "text": "rough",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "8e25d6b5667c": {
+  "text": "The ants only go after very small things.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "8e2f22f0fc60": {
+  "text": "There is not one bridge over the Amazon.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "8e3de0bb96d8": {
+  "text": "Pando is very small.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "8ea4cd72e801": {
+  "text": "maybe",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "8ea55f950544": {
+  "text": "million",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "8ef553ebfc38": {
+  "text": "wood",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "8ef58e3b9d91": {
+  "text": "There is lightning up to 160 nights a year.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "8f25d7630ac2": {
+  "text": "The wind in it can go faster than 400 kilometers an hour.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "8f29e65ecef8": {
+  "text": "down",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "8f31dddeb90a": {
+  "text": "bone",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "8f7dcb8526c7": {
+  "text": "Your brain is only about 2 percent of your body.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "8f8aa6a7a731": {
+  "text": "only about",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "8f8c75fa102f": {
+  "text": "when it rains",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "8fbd16470492": {
+  "text": "stays wet",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "8ffcd64bf492": {
+  "text": "there is",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "90253581c5a5": {
+  "text": "grow into",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "9026b48806a1": {
+  "text": "end",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "90ca08deb89b": {
+  "text": "in the middle of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "90e52311b9e9": {
+  "text": "on their own",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "90eb2b2ec2b5": {
+  "text": "lightning",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "90ed8ca6ffe6": {
+  "text": "ice",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "911d10e34b3b": {
+  "text": "button",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "911fdb2304f5": {
+  "text": "stone",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "912ffa245050": {
+  "text": "hand",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "915127a0e8d7": {
+  "text": "hard",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "915483291be3": {
+  "text": "own",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "915cb34bfd95": {
+  "text": "a long time ago",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "91838cba00e6": {
+  "text": "next to it",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "919a606c268d": {
+  "text": "little by little",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "91be8627501b": {
+  "text": "A new baby can hold its own body up for a few seconds.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "91d08e2ddea0": {
+  "text": "deep into the mud",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "91e1e7fb0089": {
+  "text": "the same as",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "91fb92cbe285": {
+  "text": "Your hand moves away before you feel the pain.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "92044510d692": {
+  "text": "today",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "923617bf6809": {
+  "text": "over many years",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "9286770cda67": {
+  "text": "which",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "92ef1c8be475": {
+  "text": "again and again",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "93373e226056": {
+  "text": "die",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "935741dfb2d2": {
+  "text": "the one farthest west",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "93579b4b58cb": {
+  "text": "ball",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "9357af659f90": {
+  "text": "play",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "936b7333cb47": {
+  "text": "east",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "937ddcdf40cc": {
+  "text": "history",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "93819f4405a0": {
+  "text": "in another way",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "93977e62dcd3": {
+  "text": "team",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "93a2bb3198e1": {
+  "text": "jellyfish",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "93a753c4bcd7": {
+  "text": "less loud",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "93ba7d565409": {
+  "text": "sure",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "93cdb04a45cc": {
+  "text": "otter",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "93d2048c673a": {
+  "text": "swim in circles",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "93d9d768e1bd": {
+  "text": "all of it",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "93db8273d90d": {
+  "text": "cell",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "941f4caa92b2": {
+  "text": "The plant drops its leaves every winter.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "94218f78375e": {
+  "text": "pull away",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "9421e188e725": {
+  "text": "much longer than",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "943bdd5b6633": {
+  "text": "love",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "945e2ec46f0c": {
+  "text": "rocks like these",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "94bc66d9f2e3": {
+  "text": "pulls tight",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "94e5a8443cea": {
+  "text": "head",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "94f1d9620911": {
+  "text": "color",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "94f4ff28b706": {
+  "text": "for a long time",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "94f6fd264d1e": {
+  "text": "pull away",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "9529ff876f2a": {
+  "text": "young",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "952c3787ecf7": {
+  "text": "child",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "955961080694": {
+  "text": "hole",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "956343f40167": {
+  "text": "with a white elephant on it",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "958764201be1": {
+  "text": "You get a new skeleton every year.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "95bf90654cbc": {
+  "text": "up to",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "95d388c62fef": {
+  "text": "life",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "95e5d65989e3": {
+  "text": "said no",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "960e8b376add": {
+  "text": "and yet",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "961ac7c4a631": {
+  "text": "story",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "962fa674b282": {
+  "text": "joins them all",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "9647f7d7dc53": {
+  "text": "does an important job",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "96b03611dee2": {
+  "text": "problem",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "96cac0c30d4c": {
+  "text": "since",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "96ccd1054058": {
+  "text": "like a blue river",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "96d7611e7516": {
+  "text": "group",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "975f11590e4e": {
+  "text": "The message goes to your brain first.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "97812ca98272": {
+  "text": "stand",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "97bf167cee46": {
+  "text": "kind",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "97c39b942e76": {
+  "text": "poison",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "97fdf51ba8ed": {
+  "text": "right on",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "982a1d7d660f": {
+  "text": "Mint really makes your mouth colder.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "984b7bdcde98": {
+  "text": "message",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "985b23d460fd": {
+  "text": "or",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "98a22e30f3d4": {
+  "text": "bread",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "98c6aa44f99f": {
+  "text": "thing",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "98c9e52d542a": {
+  "text": "all the other parts",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "98db36304e67": {
+  "text": "Its fruits look like apples.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "9926d2bb06d2": {
+  "text": "billion years ago",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "9936fe84f7b0": {
+  "text": "Most of that energy helps its cells send messages.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "995cbf4fa90b": {
+  "text": "think",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "995fadd9cbfa": {
+  "text": "turned pink",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "99610ae46fa7": {
+  "text": "The stone pillars are more than 11,500 years old.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "998ebb71f80c": {
+  "text": "send",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "99ae08f2ea67": {
+  "text": "away",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "99ce50ed1bc8": {
+  "text": "egg",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "99dcdbb0ba95": {
+  "text": "rot",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "99e34d777769": {
+  "text": "today",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "9a3dd820a03c": {
+  "text": "keeps the water warm",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "9a44e54d112b": {
+  "text": "keeps coming in",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "9a4ddc144ce9": {
+  "text": "spike",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "9a813aafc91b": {
+  "text": "offer",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "9b0705883cc0": {
+  "text": "point",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "9b0ac947af62": {
+  "text": "burns with blue fire",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "9b5d5df73720": {
+  "text": "you",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "9b779009ec23": {
+  "text": "powder",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "9bc942b51adf": {
+  "text": "times a minute",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "9bcaf078a3cd": {
+  "text": "pay",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "9bd05a4fd295": {
+  "text": "arrive",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "9bd5f20dc849": {
+  "text": "make soup",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "9c0131f30ff8": {
+  "text": "Turritopsis can start its life again.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "9c072ece5092": {
+  "text": "for",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "9c1d4f3122d2": {
+  "text": "whale",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "9c7cce1e0087": {
+  "text": "The Lyrebird can only copy other birds.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "9c7d0bfdf653": {
+  "text": "rain drops",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "9c838adcc93e": {
+  "text": "while",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "9cc0f5edd707": {
+  "text": "doctor",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "9cd94c2e70c9": {
+  "text": "mouse",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "9ce2ad4f80a2": {
+  "text": "in a few hours",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "9ce97aa6dc88": {
+  "text": "see",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "9cf691043da0": {
+  "text": "the last one",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "9d02e09fb209": {
+  "text": "well",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "9d0334c81974": {
+  "text": "there",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "9d29a8a70e81": {
+  "text": "any",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "9d34f426b5ff": {
+  "text": "If you stand under it when it rains, the water can burn your skin.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "9d44a7593629": {
+  "text": "speak",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "9d6c9928d185": {
+  "text": "that is why",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "9db9c016a539": {
+  "text": "heat",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "9dcdd14c11ec": {
+  "text": "do",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "9e0a6e31a8fb": {
+  "text": "had a problem with",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "9e2fe7a475ca": {
+  "text": "Tardigrades went into space for 10 years.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "9e482f9e4e4e": {
+  "text": "Sea urchins have no spikes.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "9e7c091dae15": {
+  "text": "car",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "9e94f2b0740a": {
+  "text": "shark",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "9eb2845857c8": {
+  "text": "clear",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "9eb937863d04": {
+  "text": "so big that",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "9ed0f30b19ad": {
+  "text": "up in the air",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "9ef7307e4702": {
+  "text": "pull",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "9f066dffbd62": {
+  "text": "fall",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "9f5423baa5ca": {
+  "text": "dangerous",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "9f544d6f198d": {
+  "text": "just under the knee",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "9f8891279e95": {
+  "text": "Cutting an onion makes a gas that goes into the air.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "9f98ca7162f7": {
+  "text": "rough",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "9fa40dab916b": {
+  "text": "People used rice to build some parts of the Great Wall.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "9fa508befc41": {
+  "text": "get through the winter",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "9fb8612f6352": {
+  "text": "one of the very few",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "9fc8b85e01d1": {
+  "text": "Only two people can be on the bridge at the same time.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "9fe062775319": {
+  "text": "by the time",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "a0314b0d03a5": {
+  "text": "tree",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "a06d548f3236": {
+  "text": "full of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "a086ccb1bf01": {
+  "text": "keep making",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "a09c4324c455": {
+  "text": "kill",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "a0d7d55534aa": {
+  "text": "Alaska is the state farthest east and west, but not north.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "a1240c8ac21e": {
+  "text": "not even know",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "a13b687a7c7f": {
+  "text": "perfectly",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "a16f9d14daf3": {
+  "text": "You blink about 15 to 20 times a minute.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "a19cd176fcec": {
+  "text": "baby",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "a1f3523da63d": {
+  "text": "pull",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "a1fbf0d95621": {
+  "text": "hear",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "a2430cbf235c": {
+  "text": "his",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "a279f4879e7d": {
+  "text": "cry",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "a29d90dc8fb2": {
+  "text": "language",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "a2a1b1907e36": {
+  "text": "on its own",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "a2e07311d0d9": {
+  "text": "give",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "a2e5806a9388": {
+  "text": "second",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "a325c61496e3": {
+  "text": "Many people died.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "a36aaf2d4eed": {
+  "text": "one in four",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "a38e949ecfa7": {
+  "text": "kelp",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "a39603c04ca8": {
+  "text": "People built it after Stonehenge.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "a3f793e393ef": {
+  "text": "runs down the mountain",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "a3ff9d03468a": {
+  "text": "moon",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "a4015fceb89c": {
+  "text": "The water under the ice is not ice.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "a46fbed1dbf8": {
+  "text": "In winter, the frog's heart stops.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "a481fd230281": {
+  "text": "With the light, the squid makes a big shadow.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "a4858b06b35d": {
+  "text": "record",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "a48d4adbdec3": {
+  "text": "Rain drops hurt a lot when they hit you.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "a4963ae7cf7a": {
+  "text": "all the other parts",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "a4abd961f928": {
+  "text": "bring",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "a56dbbe9e003": {
+  "text": "far from each other",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "a57a230c91d6": {
+  "text": "bright pink",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "a57bbe014a7a": {
+  "text": "watch",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "a5a821f63e3e": {
+  "text": "tall",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "a5b64ca0d20e": {
+  "text": "the water bear",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "a5c4321059e9": {
+  "text": "so far west that",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "a5ccfd7c601c": {
+  "text": "forest",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "a5e86bace4b9": {
+  "text": "animal",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "a61c17b90ade": {
+  "text": "control",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "a61fe7d50715": {
+  "text": "let go",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "a629307911bd": {
+  "text": "went down the hole",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "a641f219cfa7": {
+  "text": "state",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "a65915ca30c1": {
+  "text": "It grows out through the narwhal's lip.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "a6693b0ab773": {
+  "text": "do not have to",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "a685b65ddc14": {
+  "text": "month",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "a6b3e9cadfcb": {
+  "text": "for a long time",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "a6ddc53b3406": {
+  "text": "Many of the languages come from small groups in the mountains.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "a6eaedae8f85": {
+  "text": "copy",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "a6f0289d1626": {
+  "text": "turns into ice",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "a717bfa13c9a": {
+  "text": "to",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "a734a9f51c42": {
+  "text": "up to 125 tons",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "a78a5d3b04dd": {
+  "text": "helps a forest grow",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "a78c28c106c1": {
+  "text": "slowly",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "a79574e2cacb": {
+  "text": "People cut pictures of cars into the stones.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "a79f987f08a0": {
+  "text": "cloud",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "a7dbca1fd20f": {
+  "text": "hill",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "a8302c916737": {
+  "text": "on top",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "a8b76b02669a": {
+  "text": "You need a camera to see it.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "a8d3eef58327": {
+  "text": "just a trick",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "a8ddf3355527": {
+  "text": "for longer",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "a9085f0d246a": {
+  "text": "face",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "a925a61f6bdc": {
+  "text": "dead skin cells",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "a935f3e72d7f": {
+  "text": "Lake Hillier is pink all year.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "a9c0341369ff": {
+  "text": "The long thing on its head is a horn.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "a9eb1d8be223": {
+  "text": "the island of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "a9ee2a23bedf": {
+  "text": "carry",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "aa0e6b3593bf": {
+  "text": "These bridges get older and worse.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "aa2083f391e9": {
+  "text": "tornado",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "aa4b465f2f72": {
+  "text": "camera",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "aa8269d3d9cf": {
+  "text": "The first computer mouse was made of wood.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "aa91bd3022c4": {
+  "text": "green",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "aab628f77f2c": {
+  "text": "since then",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "aacae4c88552": {
+  "text": "usually",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "aadb10ea9f66": {
+  "text": "in another way",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "aae48b8cb0a9": {
+  "text": "happen",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "aaf987232657": {
+  "text": "This plant can live for up to 2,000 years.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "ab04d0a29859": {
+  "text": "Its blood is the same color as the blood of people.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "ab0bbf0c4c7c": {
+  "text": "food",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "ab49683a206c": {
+  "text": "on the sides",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "ab75ff4b0c61": {
+  "text": "smells like",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "ab8043743bcf": {
+  "text": "work as a team",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "abd79e3c6fae": {
+  "text": "sell",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "abf008c5dd52": {
+  "text": "at the top",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "abff082ad5c0": {
+  "text": "Lonar Lake stayed pink after the rains came back.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "ac1492526837": {
+  "text": "clean",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "ac3136647aeb": {
+  "text": "still alive",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "ac581c66d2ee": {
+  "text": "A fire whirl turns around and around.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "ac584802386f": {
+  "text": "at night",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "ac6a36d4ce20": {
+  "text": "let",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "ac76b7426fe5": {
+  "text": "signal",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "ac9649d62f7e": {
+  "text": "each",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "acac807a7834": {
+  "text": "King Rama IV wrote a letter to the American president.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "accc4523d736": {
+  "text": "nose",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "acf614c29a37": {
+  "text": "map",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "ad0c187d1770": {
+  "text": "come down",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "ad28e4bd992b": {
+  "text": "teach",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "ad4794426d03": {
+  "text": "People on La Gomera can talk just by whistling.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "ad4c8e3feaba": {
+  "text": "bud",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "ad71b2605f6f": {
+  "text": "does not smell good at all",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "ada6af1ca45a": {
+  "text": "another",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "adb6dadc5475": {
+  "text": "gets it from",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "add7c7cef9ce": {
+  "text": "kicks up",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "addf57849d57": {
+  "text": "Some of the stones weigh up to 125 tons.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "ade97e7d41ea": {
+  "text": "meet",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "aecdc7fe55db": {
+  "text": "not in , but in",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "aeea368da70c": {
+  "text": "The rain picks up the red color on its way down.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "aefeab41ea4b": {
+  "text": "at that time of year",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "af1ad47fa7b5": {
+  "text": "put",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "af2800b982ba": {
+  "text": "offer",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "af37cbce4f26": {
+  "text": "bad",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "af7ee2daf819": {
+  "text": "market",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "af8ccf2c1ff4": {
+  "text": "let the car go",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "af9441384890": {
+  "text": "even sharks",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "afa4d4357afe": {
+  "text": "started to farm",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "afbca006269d": {
+  "text": "with a white elephant on it",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "afc10feb55ae": {
+  "text": "computer",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "afdefe83178a": {
+  "text": "mud",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "afed99cfa625": {
+  "text": "whole",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "b0406741426e": {
+  "text": "like this",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b067ea89befc": {
+  "text": "up from the ground",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "b0a253631166": {
+  "text": "the place where they live",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b0a540fc22b8": {
+  "text": "very little",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "b0af2d87b5f3": {
+  "text": "alien",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "b0b27c625815": {
+  "text": "Some of the fire runs down the mountain like a blue river.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "b0c6e04b465a": {
+  "text": "look like that",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b0e60fff9544": {
+  "text": "station",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "b0ebb078628e": {
+  "text": "fit inside it",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "b123181d7ccd": {
+  "text": "A dead whale is food for animals for only one week.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "b1245e4cc16d": {
+  "text": "leaf",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "b1940d5ca9aa": {
+  "text": "grow back",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b22a90e93aab": {
+  "text": "eat the kelp forests away",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "b231aec82907": {
+  "text": "he",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "b239502bae35": {
+  "text": "become",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "b25a4a86fe0f": {
+  "text": "break",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "b2795e8cbf70": {
+  "text": "system",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "b28054c9862e": {
+  "text": "write",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "b2a08d01a605": {
+  "text": "two out of three",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b2b7d841a79e": {
+  "text": "fire whirl",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b2be8cff32bd": {
+  "text": "whale",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "b2dba94193fc": {
+  "text": "next to",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b303c197e371": {
+  "text": "swim",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "b31c9f87073c": {
+  "text": "At night, the city has lights in many colors.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "b3287b1e6077": {
+  "text": "skin",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "b329787c9948": {
+  "text": "looks like blood",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "b342d6742605": {
+  "text": "bigger than all of Earth",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "b35bbc6d424f": {
+  "text": "something like this",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b3acc7d514f1": {
+  "text": "take care of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "b3b8fecc8391": {
+  "text": "The lake grows to about 5 times its size.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "b3f5ce305462": {
+  "text": "pain",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "b3febf4ee5fc": {
+  "text": "eat",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "b403ef50042a": {
+  "text": "hand",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "b43ae1ad1f62": {
+  "text": "desert",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "b454b7ad1c8f": {
+  "text": "one of these flags",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b457068b2a7d": {
+  "text": "she",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "b4cf1749fe3e": {
+  "text": "stem",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "b4f9e1f59684": {
+  "text": "The Tonle Sap River always runs the same way.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "b518e352966c": {
+  "text": "she",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "b51e1f6fcc51": {
+  "text": "The Romans built walls in the sea.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "b5524596e319": {
+  "text": "perfectly",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "b578e329ae94": {
+  "text": "arrive",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "b59ef9a032a9": {
+  "text": "get through the winter",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "b5b288ed2844": {
+  "text": "so strong that",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b5efd4d69d5a": {
+  "text": "swim in circles",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b5fa759b21c0": {
+  "text": "live on the island",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b5fe48924425": {
+  "text": "Abraham Lincoln was the president when the letter arrived.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "b62a949717df": {
+  "text": "metal",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "b63b19cca078": {
+  "text": "here is another one",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b64bb8fe6a02": {
+  "text": "the other side",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b653bd70157c": {
+  "text": "picks up",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "b669d6d2a23a": {
+  "text": "split",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "b672b843da54": {
+  "text": "came back",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "b67fcab4c648": {
+  "text": "light",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "b6adb1c09003": {
+  "text": "talk to each other",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b6d00c94784e": {
+  "text": "every year",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "b6d65f066630": {
+  "text": "a tiny part of a second",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b6fd758a6d91": {
+  "text": "one way , the other way",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "b716793bee4f": {
+  "text": "The pillar is about 7 meters high.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "b74075ac0ec4": {
+  "text": "cut pictures into",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b78b7efca6c1": {
+  "text": "got up",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "b7c809e12f48": {
+  "text": "fit inside it",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b7f6f20e7a70": {
+  "text": "The wind carries dust out of the Sahara every year.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "b7fad6b2b991": {
+  "text": "just by",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "b8165f5533ad": {
+  "text": "the Great Pyramid",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b818bea19635": {
+  "text": "back",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "b81a40583e7d": {
+  "text": "flower",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "b83db6807fc5": {
+  "text": "next",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "b849d4c2ded1": {
+  "text": "Thai people call their city Bangkok.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "b8b9ba3981f9": {
+  "text": "Grace Hopper's team found a dead moth inside a computer.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "b8e423a74342": {
+  "text": "can",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "b96d5cd39f31": {
+  "text": "all year",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b99102d2cded": {
+  "text": "closer to",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "b99633077949": {
+  "text": "getting smaller",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b9b91f9ee370": {
+  "text": "without",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "b9d67bf64c0b": {
+  "text": "duck",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "b9d96961170b": {
+  "text": "let the car go",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b9dbfda8794d": {
+  "text": "high up",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "b9ee9f20407b": {
+  "text": "tired",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "b9fb4cb83422": {
+  "text": "line",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "ba1aa7f74631": {
+  "text": "The outside of a tooth can grow back.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "ba1fd2c37ca4": {
+  "text": "over many years",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "ba38905b6c13": {
+  "text": "Rocks like these first grew on Earth about 3.5 billion years ago.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "bac4ee9bd59b": {
+  "text": "wear them out",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "baf82b81aeb5": {
+  "text": "reflex",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "bb088c8c4973": {
+  "text": "many",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "bb21ec4970a5": {
+  "text": "those",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "bb7100fde259": {
+  "text": "the smallest living things",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "bb886189fe4b": {
+  "text": "change",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "bb8fb8cba518": {
+  "text": "as cold as",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "bb966efda08c": {
+  "text": "ant",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "bbdd79c52185": {
+  "text": "hit",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "bbf195557bef": {
+  "text": "may not be right",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "bc2e1a00cc1a": {
+  "text": "The Maya made small holes in their front teeth.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "bc3bb0782bdb": {
+  "text": "made out of wood",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "bc3f9a25de1d": {
+  "text": "across",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "bc62316b77c6": {
+  "text": "next to",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "bc6658ce9ebe": {
+  "text": "protect",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "bc8513d6d9a9": {
+  "text": "hamburger",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "bc9be9da6c85": {
+  "text": "come down",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "bcb181cfac70": {
+  "text": "real",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "bcb6ad2a4411": {
+  "text": "maybe",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "bcec77d2c41e": {
+  "text": "About 27 million tons of dust come down on the Amazon.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "bcfeeb326268": {
+  "text": "stand",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "bd344030ce88": {
+  "text": "That is about 50 percent of all the languages on Earth.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "bd53d14db8ec": {
+  "text": "after that",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "bd843b443680": {
+  "text": "already",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "bdb0e56166b7": {
+  "text": "cared about",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "bdb179214f51": {
+  "text": "a piece of paper",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "bdc56d516468": {
+  "text": "good at",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "bdcac7069958": {
+  "text": "cook",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "bdea946aecb8": {
+  "text": "too slowly for you to see",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "be05b7e6f117": {
+  "text": "The plant only ever grows two leaves.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "be3d7a5775c8": {
+  "text": "cut pictures into",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "be4562ea17cc": {
+  "text": "day",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "be64d7dedbec": {
+  "text": "right back",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "be66e5c28a0b": {
+  "text": "fish",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "be92837d4535": {
+  "text": "did the job",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "be939dc9ceb7": {
+  "text": "does not smell good at all",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "be9733cd3a9d": {
+  "text": "one kind of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "bebcfebb2f6d": {
+  "text": "bottom",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "bee98d611ced": {
+  "text": "the last one",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "beec1a695d08": {
+  "text": "Your liver can grow back.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "bef1ed78189e": {
+  "text": "size",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "bf15978b9cb1": {
+  "text": "not one",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "bf28f0f2e2f7": {
+  "text": "there",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "bf764db5f814": {
+  "text": "platypus",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "bf8fa305dba5": {
+  "text": "wheel",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "bfa790f142e7": {
+  "text": "do not have to",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "bfaa37712046": {
+  "text": "come down with the rain",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "bfad92208203": {
+  "text": "shape",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "bfcbe4604be6": {
+  "text": "They use every part of the duck.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "bfcf32de64d3": {
+  "text": "Your heart stops to rest at night.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "bfd09dc2198b": {
+  "text": "great",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "bfe01c95b99e": {
+  "text": "american",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "c00d2fec5e9d": {
+  "text": "The wind splits the leaves into many parts.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "c04f4aad95c4": {
+  "text": "pole",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "c05773dfe8b5": {
+  "text": "something hot",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "c06291b0bc1d": {
+  "text": "different",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c08d5d69d434": {
+  "text": "on the side of a mountain",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "c0aa98d5849f": {
+  "text": "red",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "c0ae18b092e0": {
+  "text": "all",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "c0ca839fbc12": {
+  "text": "mouth",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "c0d1dd7aa8dd": {
+  "text": "make soup",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "c0d88b514c7c": {
+  "text": "from high up",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "c0dcc7ecb518": {
+  "text": "hill",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c0e1fd41c7ed": {
+  "text": "wear",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c15148ce9201": {
+  "text": "farm",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c1855e9398eb": {
+  "text": "very",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c1c5da43f663": {
+  "text": "years ago",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "c1dcec5bf341": {
+  "text": "The land around beaver ponds gets very dry.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "c22105e59f1f": {
+  "text": "hear",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c2252504285f": {
+  "text": "go on with its life",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "c22be8d9fadc": {
+  "text": "the same way",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "c232494f6f57": {
+  "text": "roast",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c2556669c402": {
+  "text": "hold on to",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "c29176968c7a": {
+  "text": "there is",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "c2e6b0010825": {
+  "text": "eat the kelp forests away",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "c3002d33bee1": {
+  "text": "They put rice between the stones.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "c3049034434b": {
+  "text": "lightning",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "c32fbc639ba3": {
+  "text": "blood",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c384a887a5ab": {
+  "text": "blink",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "c3a93701ede8": {
+  "text": "a world record",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "c3b48bca6a73": {
+  "text": "Many people work at Doai station.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "c3f721ec5d92": {
+  "text": "out",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "c415977852f6": {
+  "text": "then",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "c444d3f30644": {
+  "text": "throws its arms out",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "c4c1765ecbf8": {
+  "text": "bone",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c4d33673c02e": {
+  "text": "or",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "c4e9acc90113": {
+  "text": "bear",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "c4ecbf8a41fb": {
+  "text": "Alaska has no islands.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "c51304219cd8": {
+  "text": "keeps the water warm",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "c5571ae436b9": {
+  "text": "burn",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c56f906dfa9a": {
+  "text": "tongue",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c57110142294": {
+  "text": "open",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c576f68531c2": {
+  "text": "beat",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c58cc4264fd0": {
+  "text": "stops to rest",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "c5a33b9ff704": {
+  "text": "young",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c5c6ab56cb71": {
+  "text": "around and around",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "c5f31d8d177b": {
+  "text": "These rocks are in Shark Bay, Australia.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "c5ff60a5da5a": {
+  "text": "The Lyrebird lives in Australia.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "c61ed8bc1320": {
+  "text": "strange",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "c629a485d3eb": {
+  "text": "record",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c65c095d7529": {
+  "text": "here",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c6c501b583b0": {
+  "text": "shape",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "c6d4fadf0605": {
+  "text": "let",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "c6e9e5624c5f": {
+  "text": "machine",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c6f2f3b6b674": {
+  "text": "grow back",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "c704ff2d4832": {
+  "text": "off",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "c746bd71a1cc": {
+  "text": "for a very long time",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "c7620baa3d7a": {
+  "text": "share the island",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "c789890148e1": {
+  "text": "way",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c7a418acd760": {
+  "text": "yet",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c7bdbe7fd49e": {
+  "text": "oxygen",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "c7e4e2ab2cec": {
+  "text": "run",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "c80d0b49c80e": {
+  "text": "great",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "c813a3cf62cb": {
+  "text": "each other",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "c842ebfda780": {
+  "text": "glass",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c84b26261a24": {
+  "text": "turn into",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "c850a6883f70": {
+  "text": "before",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "c85a103b6bfe": {
+  "text": "get flat",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "c8682f146ae2": {
+  "text": "pretty",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c8ce71808420": {
+  "text": "some parts of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "c8e9ba54c369": {
+  "text": "There were two metal wheels under the wood.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "c90d9a47684f": {
+  "text": "The water is red because it has blood in it.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "c92663511c21": {
+  "text": "fruit",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c93177c53a88": {
+  "text": "usually",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "c9412ea7bba5": {
+  "text": "Flamingos stand on just one leg for a long time.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "c9a6014f8bab": {
+  "text": "many of them",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "c9a80fc2862b": {
+  "text": "These rocks grow very fast.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "ca21dadfa171": {
+  "text": "let go",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "ca3311fcd68d": {
+  "text": "The mountains around the road trick your eyes.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "ca58ec7aacf4": {
+  "text": "Your heart beats about 100,000 times a day.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "ca807d64dc13": {
+  "text": "day",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "ca818ad25259": {
+  "text": "job",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "cae083347f2c": {
+  "text": "for part of the year",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "cae98301b569": {
+  "text": "one more",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "cafe80865cb7": {
+  "text": "People found out how the rocks move in 2014.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "cb1a67419bbb": {
+  "text": "temple",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "cb2db993823b": {
+  "text": "post",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "cb6bc7bb7723": {
+  "text": "some",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "cb850f9af208": {
+  "text": "president",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "cb8d66b1ca28": {
+  "text": "letter",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "cba36ac4725e": {
+  "text": "space",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "cbccfb32e9b0": {
+  "text": "Scientists know where the signal came from.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "cbcdb203f2c5": {
+  "text": "road",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "cbd207f54042": {
+  "text": "goes by",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "cbdbd33312cd": {
+  "text": "At night, there is no light in the water.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "cc40b5bcfa22": {
+  "text": "rock",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "cc532842ca81": {
+  "text": "every part of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "cc65a0a4f6fc": {
+  "text": "here",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "cc942a552bde": {
+  "text": "years ago",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "cca5ad471238": {
+  "text": "The biggest fire whirls can pull trees out of the ground.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "cd4ef2640663": {
+  "text": "getting smaller",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "cd968cd9cfa4": {
+  "text": "school",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "cda53f2bc3f2": {
+  "text": "call",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "cdb29a36188f": {
+  "text": "university",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "cdc04ba0fedb": {
+  "text": "termite",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "cdcd3e29c82c": {
+  "text": "pulls tight",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "ce062321f2c6": {
+  "text": "The tree makes food for the ants.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "ce3fa6934a3b": {
+  "text": "No one used the word bug for machine problems before 1947.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "ce4371c6eef2": {
+  "text": "seed",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "ce6495644cb8": {
+  "text": "An octopus has blue blood.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "ce7a03379fef": {
+  "text": "a trick of the light",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "ce9c978b263a": {
+  "text": "more than",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "cea56cb97b6f": {
+  "text": "everything",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "cea61c2b7d3e": {
+  "text": "we",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "ceb26362b002": {
+  "text": "Whales come up to the top of the sea to poop.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "ceba0edf49f8": {
+  "text": "knee",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "cec3e0d9d93f": {
+  "text": "that is why",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "ceca51f6853f": {
+  "text": "To get out, you go up 46 steps.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "cee633af8e69": {
+  "text": "circle",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "cef613b7882d": {
+  "text": "Your skin is slower than your bones.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "cf151a8f2ea8": {
+  "text": "fill",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "cf166d132bb8": {
+  "text": "something like this",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "cf180beb9c58": {
+  "text": "runs off it",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "cf2a181fdc9f": {
+  "text": "take out",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "cf8df8b45d78": {
+  "text": "People call it Ice Falls.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "cfd3222e5515": {
+  "text": "a piece of paper",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "cfed9926b407": {
+  "text": "Only one country is on the island.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "d025da1551c3": {
+  "text": "oil",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d02c4fc842a2": {
+  "text": "just for them",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "d0568f66ecfc": {
+  "text": "something",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d08b1f6d4e71": {
+  "text": "soup",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d0ab7c65024f": {
+  "text": "onion",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d0cff60840e5": {
+  "text": "poison",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d123f989830f": {
+  "text": "Standing on one leg uses a lot of energy.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "d14d7a96cc71": {
+  "text": "come from real stories",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "d15cb8bfef18": {
+  "text": "need",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d161087a6080": {
+  "text": "A drop that gets too big breaks into smaller drops.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "d188bd350b28": {
+  "text": "People cannot see the ball.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "d1925c015e38": {
+  "text": "closer to",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "d1ac4c332482": {
+  "text": "around and around",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "d1cd0def6392": {
+  "text": "keeps giving",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "d1de5fd379da": {
+  "text": "turns these parts on",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "d2091b346003": {
+  "text": "pick",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d20c7438e273": {
+  "text": "empire",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d222b6e7bf5c": {
+  "text": "the water bear",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "d22649c4c93f": {
+  "text": "as cold as",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "d2347bdf4786": {
+  "text": "far from each other",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "d26a36172040": {
+  "text": "turn",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d2711cd5b0a6": {
+  "text": "The first webcam showed a coffee pot.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "d273260390b6": {
+  "text": "The webcam picture was very big and clear.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "d27c74d5b666": {
+  "text": "want",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d2b324e1320d": {
+  "text": "another",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d2e354fc7d1c": {
+  "text": "There are only 12 Chocolate Hills.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "d30347134909": {
+  "text": "feel",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d31f644e8836": {
+  "text": "makes it turn",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "d3d69886d1b1": {
+  "text": "even",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d3eb2a43d901": {
+  "text": "say",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d4119f4a7b55": {
+  "text": "long",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d438a0e38259": {
+  "text": "full",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d44c9361bfde": {
+  "text": "People built the temple more than 1,500 years ago.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "d4545b8e20e3": {
+  "text": "lose",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d48305fa9610": {
+  "text": "The baby throws its arms out.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "d4831c8940a8": {
+  "text": "mix",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d496b21865b0": {
+  "text": "mouth",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d49cf241b39f": {
+  "text": "telescope",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d4a175a7d490": {
+  "text": "The message goes to your spine first.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "d4b1d86e116f": {
+  "text": "pink",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d4bff4f0521f": {
+  "text": "building",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d4c7d6e790e7": {
+  "text": "They take the ice from a river.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "d4d9ee8cda59": {
+  "text": "Rafflesia is the biggest flower in the world.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "d4f2e855854f": {
+  "text": "keep making",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "d4f83f983eec": {
+  "text": "apple",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d5408b0a1cb8": {
+  "text": "different",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d55be84c7ec2": {
+  "text": "looking for oil",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "d564d04048b8": {
+  "text": "open their mouths",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "d5790e8d296d": {
+  "text": "for part of the year",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "d57d43e6805a": {
+  "text": "small",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d586562db5d8": {
+  "text": "kick",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d58a464b6a19": {
+  "text": "easy",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d593d3d00e6e": {
+  "text": "middle",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d5a5190500d0": {
+  "text": "The fire can be 5 meters high.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "d5c2011b8941": {
+  "text": "one more surprise",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "d5c8e1655fe7": {
+  "text": "The wind pushes the ice into the rocks.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "d5d9327b6639": {
+  "text": "just for them",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "d6297f381255": {
+  "text": "The ball weighs 6 tons.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "d6316b7e3f1a": {
+  "text": "go through",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "d685569fde1b": {
+  "text": "keep very still",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "d68cccc65809": {
+  "text": "call",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d6d6ba869483": {
+  "text": "weather",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d6d72f778c63": {
+  "text": "whistle",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d6de1fd79b69": {
+  "text": "wet",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d6fa22de6c0e": {
+  "text": "second",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d71237603dc6": {
+  "text": "slows down",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "d73d1e80062c": {
+  "text": "piece",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d76e28d672a9": {
+  "text": "wear them out",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "d77542eb6754": {
+  "text": "pyramid",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d786b8c9bcde": {
+  "text": "sneeze",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d7a3ce5a9f93": {
+  "text": "all the way down",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "d7c850002622": {
+  "text": "even if",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "d7d0f04eab49": {
+  "text": "one of the biggest",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "d7e3654f7914": {
+  "text": "heats up",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "d7eca3daead2": {
+  "text": "half",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d82547802216": {
+  "text": "up to 125 tons",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "d8588375c031": {
+  "text": "keeps coming in",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "d87514209e02": {
+  "text": "valley",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d893d8846e11": {
+  "text": "even if",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "d8d7fee01fc3": {
+  "text": "octopus",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d9061d4d4862": {
+  "text": "ocean",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d930b7213546": {
+  "text": "show",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d97ecc816f9f": {
+  "text": "sea",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d984f97f9b49": {
+  "text": "very little",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "d985a16304e9": {
+  "text": "many",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d985fdfbcea6": {
+  "text": "turns brown",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "d99c9f9c93f6": {
+  "text": "last",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "d9b653595156": {
+  "text": "ice",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "d9c489975840": {
+  "text": "locks into place",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "d9ce3b4d4b91": {
+  "text": "all the way across",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "d9ff44a1783b": {
+  "text": "anything",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "da1c68e2c299": {
+  "text": "lake",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "da6e38dcb011": {
+  "text": "Europa has a big ocean under its ice.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "da70cb536c4c": {
+  "text": "air",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "daa9c88a3e30": {
+  "text": "any",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "dac64245b8e1": {
+  "text": "life",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "daca34eeba10": {
+  "text": "starts to burn",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "dadf307b3500": {
+  "text": "also",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "dae4ca9429a4": {
+  "text": "less",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "daf66c50264b": {
+  "text": "goes into",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "db35f9c8fa62": {
+  "text": "to get out",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "db386de144d9": {
+  "text": "he",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "db3f8add9c74": {
+  "text": "drop",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "db803d12d53b": {
+  "text": "group",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "dbc7c07e4876": {
+  "text": "think",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "dbdd3050afa4": {
+  "text": "face",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "dc0887208d0e": {
+  "text": "two and a half times",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "dc0a6263d24f": {
+  "text": "follow",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "dc2973bbbb0a": {
+  "text": "know",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "dc478baa9dc0": {
+  "text": "off the coast of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "dc4d0c33c122": {
+  "text": "The king offered to send only one elephant.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "dc65b9ca704c": {
+  "text": "car",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "dc8bb171805f": {
+  "text": "island",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "dc8df1d19ecb": {
+  "text": "comes from",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "dca601f4e65e": {
+  "text": "Doctors cannot take out any of the liver.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "dcb3af72b248": {
+  "text": "land",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "dccb3c742f2b": {
+  "text": "the one farthest east",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "dd18e8328330": {
+  "text": "root",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "dd6947194428": {
+  "text": "the place where they live",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "dd9035a7bc0d": {
+  "text": "shell",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "ddaaa83491fa": {
+  "text": "anything",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "ddd7ed16719d": {
+  "text": "cave",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "ddee40bf81b5": {
+  "text": "the time of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "ddeea47f0956": {
+  "text": "narwhal",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "de0c926b6ce0": {
+  "text": "pull trees out of the ground",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "de1c8a0d6e5b": {
+  "text": "bird",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "de512ddd7bd9": {
+  "text": "all of them",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "de5f6cc0f41c": {
+  "text": "tall",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "de9782c5a6bb": {
+  "text": "tear",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "de9faefc093f": {
+  "text": "All mammoths died before people built the pyramids.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "df1fb1e4f4d0": {
+  "text": "earthquake",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "df82d7b6ad19": {
+  "text": "Alaska is the American state that is farthest north.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "df89fc09f73c": {
+  "text": "right",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "df935753ffd2": {
+  "text": "machine",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "dfa6eb1add6a": {
+  "text": "a small part of",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "dfc16942062d": {
+  "text": "what",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "dfdf15785d2c": {
+  "text": "The new flag looks different if you hang it the other way up.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "e0049d4a9833": {
+  "text": "cry",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e00ceb09af5d": {
+  "text": "wall",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e013c7cfa7be": {
+  "text": "house",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e01693dea7fb": {
+  "text": "the smallest living things",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "e04281234ce9": {
+  "text": "years old",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "e07282e8715b": {
+  "text": "have",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "e08758a8bd41": {
+  "text": "go",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "e0a77d98b1f4": {
+  "text": "few",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e0e266f41146": {
+  "text": "salty",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e11d4a6e3ddd": {
+  "text": "comes from",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "e1312e1f15c1": {
+  "text": "camera",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e137a031ebd3": {
+  "text": "paper",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e14b57fa23f8": {
+  "text": "bird",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e154ffb22ed9": {
+  "text": "step",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e196d191c84e": {
+  "text": "Platypus babies come out of eggs.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "e1d76f87fb63": {
+  "text": "come from real stories",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "e1df464c125a": {
+  "text": "or so",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "e1e04c1435ab": {
+  "text": "without",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "e21e58adcb31": {
+  "text": "The stone walls are new.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "e2343bc34864": {
+  "text": "grass",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "e23a3b2208a6": {
+  "text": "right inside",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "e2772ba0244e": {
+  "text": "The air pushes back on each drop.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "e2b3762120d2": {
+  "text": "does an important job",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "e2c6c203284b": {
+  "text": "blow",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "e309a0263953": {
+  "text": "again and again",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "e318e50dbcf8": {
+  "text": "runs off it",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "e332801514b7": {
+  "text": "by the time",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "e355747ce615": {
+  "text": "A voice can carry farther than a whistle.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "e3a3cb35a8fb": {
+  "text": "roof",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e3f27b13a2b8": {
+  "text": "thank",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e405a4404c75": {
+  "text": "They move the roots of a tree under a river.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "e4409862a239": {
+  "text": "stood outside in the rain",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "e445fd96b089": {
+  "text": "turn",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e45c23fea780": {
+  "text": "paper",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "e487de0c7f72": {
+  "text": "no one knows",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "e4b321ad2c15": {
+  "text": "the other way up",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "e4b95672b246": {
+  "text": "winter",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e4c5768b1108": {
+  "text": "hot",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e4d7a54dedaf": {
+  "text": "at school",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "e4e23acb414b": {
+  "text": "fire",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "e4f4bc205041": {
+  "text": "net",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "e5190ba72563": {
+  "text": "help",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e5194d39f58d": {
+  "text": "People have heard the signal many times since 1977.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "e52060025264": {
+  "text": "far",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "e52084e5a3a4": {
+  "text": "mammoth",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e52358b45161": {
+  "text": "go deep into",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "e5265edcffd4": {
+  "text": "Mint turns on the parts that tell your brain something is cold.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "e527606a9825": {
+  "text": "the top of your mouth",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "e52b0949e35b": {
+  "text": "carry",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "e5579d943a13": {
+  "text": "come",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "e57ba6f56b2e": {
+  "text": "webcam",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e583d691792f": {
+  "text": "strong",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "e5bdd33563ce": {
+  "text": "The dust is bad for the plants in the forest.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "e629392b6e66": {
+  "text": "control",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "e62d6df887b2": {
+  "text": "while",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e62de64cabf5": {
+  "text": "people",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e66c3b35635d": {
+  "text": "beaver",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "e67be56ce5e6": {
+  "text": "place",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "e6b172c4b17a": {
+  "text": "its",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e6dbe05a95f7": {
+  "text": "Most plants move too slowly for you to see.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "e6f3a9d6c7e5": {
+  "text": "who",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e7031524477b": {
+  "text": "rocks that are alive",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "e7725973f1e7": {
+  "text": "liver",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "e7ad77201c26": {
+  "text": "love",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e7df795490a4": {
+  "text": "by",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "e81487e5e693": {
+  "text": "powder",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e81490d1d270": {
+  "text": "concrete",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e81d7deff567": {
+  "text": "learn",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "e86dfb59bc00": {
+  "text": "Water from Lake Hillier looks clear in a glass.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "e879a603212a": {
+  "text": "close",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "e8969abc6fc9": {
+  "text": "farthest north",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "e89cb9308bab": {
+  "text": "All people sneeze when they look at bright light.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "e8a8a85349b5": {
+  "text": "Your heart starts to go much faster.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "e8d8d8c0dfa8": {
+  "text": "keeps the rust away",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "e955a59adae2": {
+  "text": "coffee",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "e956a73a05ad": {
+  "text": "Some termite houses can be higher than a person.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "e9b6d9e7a0a0": {
+  "text": "Even sharks come to these places.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "e9e049dd5b41": {
+  "text": "about 7 meters high",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "e9fcee8bf1e4": {
+  "text": "as big as before",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "ea0f851678fd": {
+  "text": "wind",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "ea383dd5c3d6": {
+  "text": "each",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "ea5a2d1d5864": {
+  "text": "horn",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "ea769a69d9e4": {
+  "text": "person",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "eab090c96660": {
+  "text": "go",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "eac3e72d725e": {
+  "text": "good",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "eb249f0a9a92": {
+  "text": "signal",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "eba2112b4e20": {
+  "text": "hit",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "ec1fe2746cfb": {
+  "text": "may not be right",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "ecf0a9929354": {
+  "text": "over time",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "ecf76e6e12b6": {
+  "text": "bring",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "ecfd574a1c41": {
+  "text": "talk",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "ed1703a2605e": {
+  "text": "meat",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "ed48d15b80fd": {
+  "text": "on its way down",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "ed692e13f324": {
+  "text": "after",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "ed7880b4fba3": {
+  "text": "no",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "ed96509f839c": {
+  "text": "long before that",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "edb22d87ac62": {
+  "text": "bright light",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "ede8309edf4a": {
+  "text": "heats up",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "eded8df63e26": {
+  "text": "up from the ground",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "ee2e038c904a": {
+  "text": "The small plants make about half of the oxygen in the world.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "ee34f0dc8c2f": {
+  "text": "even sharks",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "ee432d314842": {
+  "text": "a long time ago",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "ee6c1242134d": {
+  "text": "Your brain uses very little energy.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "ee6ee9d9558b": {
+  "text": "have watched it for",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "ee75e9ea9c17": {
+  "text": "bottom",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "ee8b195e6141": {
+  "text": "sound like",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "eeb6d3007410": {
+  "text": "frog",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "eec1a00f3674": {
+  "text": "build",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "eefd106052c6": {
+  "text": "stay",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "ef20cb709097": {
+  "text": "go on with its life",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "ef5e91ab4d50": {
+  "text": "share",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "ef64231513c7": {
+  "text": "here is the strange part",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "ef7f11f3c168": {
+  "text": "The dust goes across the Atlantic Ocean.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "ef8402087507": {
+  "text": "rain drops",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "efa97370ba59": {
+  "text": "higher than a person",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "efb9db416122": {
+  "text": "this",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "efe9b456467e": {
+  "text": "letter",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f02469a2a9e6": {
+  "text": "Children on the island cannot learn it at school.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "f06905ae88d0": {
+  "text": "all of it",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "f069fce55428": {
+  "text": "eat",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "f077073a094c": {
+  "text": "some",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f0973f029ea1": {
+  "text": "All of the island is a volcano.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "f0a075292cac": {
+  "text": "keeps giving",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "f0dd2365a1fc": {
+  "text": "metal",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f0ef3f730497": {
+  "text": "look like",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "f1236b8e64d5": {
+  "text": "taste buds",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "f1296eb71a51": {
+  "text": "They eat fewer than 100 ducks a year.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "f14310eea1a8": {
+  "text": "The ice buildings are very small.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "f147c40dfb4c": {
+  "text": "work",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f1565561d55c": {
+  "text": "vine",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "f1c9b18a2a5b": {
+  "text": "some of its islands",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "f1e52be73906": {
+  "text": "feels like",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "f1e6b188e42e": {
+  "text": "empty",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f1ea46dd8125": {
+  "text": "leg",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "f21fd2e20b02": {
+  "text": "dead skin cells",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "f25f497f6084": {
+  "text": "care",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "f26cb6e7989d": {
+  "text": "rock",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "f2977255158c": {
+  "text": "The tree gives the ants nothing.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "f2cb71164152": {
+  "text": "turns red",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "f2e5d4e99e2c": {
+  "text": "two out of three",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "f2eafbf68a8b": {
+  "text": "picks up",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "f2fa0b58e471": {
+  "text": "meet",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "f2fa5ddce26b": {
+  "text": "salty",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "f2fd3d9409c4": {
+  "text": "market",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f34909a9b4d6": {
+  "text": "the Great Pyramid",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "f3500e9b60a5": {
+  "text": "without killing",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "f35516921d32": {
+  "text": "pillar",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f371dd5bf41b": {
+  "text": "The dust comes from the ocean.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "f38dc3a5bb08": {
+  "text": "grows out through",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "f39e367f2e49": {
+  "text": "start",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "f3c2c6cfe374": {
+  "text": "up to 20 tons",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "f40302510f88": {
+  "text": "The walls of the Romans fell down a long time ago.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "f414ba6024c6": {
+  "text": "half",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f457e85de952": {
+  "text": "taste",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f49617c336f7": {
+  "text": "tree",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f49f093cca62": {
+  "text": "temple",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "f4a3236da201": {
+  "text": "baby",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "f4b3246ff006": {
+  "text": "oil",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "f4c16d83b763": {
+  "text": "from far away",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "f4cab408a0a8": {
+  "text": "It can be up to 30 meters long.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "f4f1960138fb": {
+  "text": "in parts of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "f54c74dd39d9": {
+  "text": "ground",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f54fb1657cc8": {
+  "text": "follow",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f5877294f21e": {
+  "text": "a little at a time",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "f5bce60469fa": {
+  "text": "fix",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f5d603d6760b": {
+  "text": "instead",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "f5daa3be939d": {
+  "text": "The storm can go on for up to 10 hours a night.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "f610c19d85c2": {
+  "text": "kicks up",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "f62e24989583": {
+  "text": "during",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f6318acdf68f": {
+  "text": "Strong winds carry red dust from the Sahara.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "f69af814d6e6": {
+  "text": "in your hand",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "f6b195e4d484": {
+  "text": "They make the city out of rock.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "f6bb35d89978": {
+  "text": "sometimes",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f6d3e56defcb": {
+  "text": "The building in Zimbabwe uses a lot of energy.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "f7338a53842f": {
+  "text": "fit",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f7a1c5e7af55": {
+  "text": "The platypus has a mouth like a duck.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "f7aea3116eef": {
+  "text": "all around",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "f7baceb10b9b": {
+  "text": "deep",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f7d89e7bd196": {
+  "text": "both",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f819b3522032": {
+  "text": "The Moro reflex never goes away.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "f8640dce0995": {
+  "text": "forest",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f88bbe8796ed": {
+  "text": "The frog lives in Alaska.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "f8964cfa33a2": {
+  "text": "The baby learns this from its mother.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "f8ad6cb4e5ff": {
+  "text": "sell",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f8de07eb12ca": {
+  "text": "flower",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f8e2d089df45": {
+  "text": "keep still",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "f8f0dcc61e8b": {
+  "text": "at school",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "f8f6a4121427": {
+  "text": "When the building moves one way, the ball moves the other way.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "f8f9e1aca927": {
+  "text": "through",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f90affc6fdb1": {
+  "text": "white",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "f913a3d38fb3": {
+  "text": "gets into",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "f9334356f237": {
+  "text": "clean",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f95b3fa8f3f9": {
+  "text": "leave",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "f963103864ec": {
+  "text": "do",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "f972ae1cc413": {
+  "text": "People in Nanjing love to eat duck.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "f97398b638a4": {
+  "text": "lot",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "f97a2449d9dc": {
+  "text": "protect",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "f97ac1401b19": {
+  "text": "Thailand's old flag had a white elephant on it.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "f9e4b192bf0d": {
+  "text": "cross",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "f9eac1981e47": {
+  "text": "language",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "fa1246bd2988": {
+  "text": "urchin",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "fa5f3549419e": {
+  "text": "body",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "fa848423f8cd": {
+  "text": "spike",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "fae512b507da": {
+  "text": "People know for sure why it rains fish in Yoro.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "fb04beee33a0": {
+  "text": "times bigger than",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "fb1853009661": {
+  "text": "why",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "fb39f9b7efad": {
+  "text": "make",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "fb63dee4ada7": {
+  "text": "after",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "fb8cd73db248": {
+  "text": "hold",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "fb928f740eb1": {
+  "text": "slow",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "fba934f96494": {
+  "text": "deep down",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "fbbe937d2589": {
+  "text": "fix",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "fbd74f490696": {
+  "text": "building",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "fc0a25587814": {
+  "text": "shell",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "fc24c624f1de": {
+  "text": "weather",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "fc2c7ea77711": {
+  "text": "up to 3 meters long",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "fc37b548c96a": {
+  "text": "put",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "fca71704c5f0": {
+  "text": "looked just like",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "fcaecddf9c29": {
+  "text": "east",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "fcb8c14fabf8": {
+  "text": "still uses today",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "fcce07ae8237": {
+  "text": "lock",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "fcce108b72dc": {
+  "text": "Many other parts of your body can grow back like this.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "fd17a21593e9": {
+  "text": "some of the stones",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "fd1990209194": {
+  "text": "river",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "fd26e0d73c1a": {
+  "text": "to",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "fd282f01b5c4": {
+  "text": "word",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "fd4d5799fc00": {
+  "text": "two of them",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "fd573d8926b9": {
+  "text": "every part of",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "fd910805ba6f": {
+  "text": "lip",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "fdb3e4c18f1f": {
+  "text": "one more",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "fdc6f1faafc9": {
+  "text": "Lincoln said yes and took the elephants.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "fdd71d7156b3": {
+  "text": "storm",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "fde3b8485e2e": {
+  "text": "salt",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "fe484c760707": {
+  "text": "The squid gives off light from its body.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "fea67f7b6a14": {
+  "text": "coffee",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "fee2f6f81c5a": {
+  "text": "volcano",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "ff10b854b38d": {
+  "text": "5 times its size",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "ff144b783783": {
+  "text": "very little air",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "ff486f5f67f5": {
+  "text": "turn back into",
+  "rate": 1.0,
+  "kind": "phrase"
+ },
+ "ff4c80a0a52b": {
+  "text": "platypus",
+  "rate": 1.0,
+  "kind": "word"
+ },
+ "ff6c9661e931": {
+  "text": "Cleopatra lived about 4,000 years ago.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "ff7433c9592e": {
+  "text": "light",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "ffa0b6875d81": {
+  "text": "The bird lives in New Guinea.",
+  "rate": 1.0,
+  "kind": "tf"
+ },
+ "ffccffa1ce85": {
+  "text": "lip",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "ffd78da5c9da": {
+  "text": "front teeth",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "ffee858adeeb": {
+  "text": "sound like",
+  "rate": 0.8,
+  "kind": "phrase"
+ },
+ "fff091e29764": {
+  "text": "round",
+  "rate": 0.8,
+  "kind": "word"
+ },
+ "2b288852bf14": {
+  "text": "India",
+  "rate": 0.8,
+  "kind": "label"
+ },
+ "4e9469838cd4": {
+  "text": "Asia",
+  "rate": 1.0,
+  "kind": "label"
+ },
+ "671dd7a84f63": {
+  "text": "Asia",
+  "rate": 0.8,
+  "kind": "label"
+ },
+ "6b7ddd66abfa": {
+  "text": "India",
+  "rate": 1.0,
+  "kind": "label"
+ },
+ "f06540735059": {
+  "text": "Mount Everest",
+  "rate": 0.8,
+  "kind": "label"
+ },
+ "f83870781de5": {
+  "text": "Mount Everest",
+  "rate": 1.0,
+  "kind": "label"
+ }
+}
